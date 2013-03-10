@@ -56,6 +56,7 @@ scale([1,2,3]);
 rotate([90,15,30]);
 rotate(90,[1,0.25,0.5]);
 </pre>
+
 ###Translate
 <pre>
 translate([0,0,10]);
@@ -76,6 +77,7 @@ intersection(
    sphere(1),
    cube(1)
 );
+</pre>
 
 ###Difference (Substraction)
 <pre>
