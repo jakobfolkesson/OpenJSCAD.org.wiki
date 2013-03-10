@@ -78,6 +78,7 @@ intersection(
    cube(1)
 );
 </pre>
+multiple objects can be intersected, also arrays.
 
 ###Difference (Substraction)
 <pre>
@@ -86,6 +87,7 @@ difference(
    cube(1)
 );
 </pre>
+multiple objects can be differentiated (subtracted) from the first element, also arrays.
 
 ## 2D Primitives
 
