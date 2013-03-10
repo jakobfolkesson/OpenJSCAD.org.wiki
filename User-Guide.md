@@ -105,4 +105,4 @@ sphere(1).difference(cube(1));    // object-oriented
 ## 2D Transformations
 
 ## See Also
-[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)
+**[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)**
