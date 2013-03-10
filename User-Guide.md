@@ -1,5 +1,14 @@
 # User Guide
 
+## .jscad Files
+
+A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
+<pre>
+function main() {
+   return sphere();
+}
+</pre>
+
 ## 3D Primitives
 
 ###Cube
@@ -48,6 +57,33 @@ rotate([90,15,30]);
 rotate(90,[1,0.25,0.5]);
 </pre>
 ###Translate
+<pre>
+translate([0,0,10]);
+</pre>
+
+###Union
+<pre>
+union(
+   sphere(1),
+   cube(0.5)
+)
+</pre>
+multiple objects can be added, also arrays.
+
+###Intersection
+<pre>
+intersection(
+   sphere(1),
+   cube(1)
+);
+
+###Difference (Substraction)
+<pre>
+difference(
+   sphere(1),
+   cube(1)
+);
+</pre>
 
 ## 2D Primitives
 
