@@ -1,6 +1,6 @@
 # User Guide
 
-## .jscad Files
+## Anatomy of a .jscad File
 
 A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
 <pre>
