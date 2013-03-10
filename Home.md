@@ -1,1 +1,1 @@
-**[OpenJSCAD.org User Guide](User-Guide)**
+**[OpenJSCAD.org User Guide](wiki/User-Guide)**
