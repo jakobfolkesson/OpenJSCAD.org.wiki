@@ -37,8 +37,10 @@ whereas fn is the amount of segments to approximate a sphere (default 32).
 <pre>
 cylinder({r: 1, h: 10});
 cylinder({r1: 3, r2: 0, h: 10});
-cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2});
+cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2, fn: 50});
 </pre>
+
+whereas fn is the amount of segments to approximate the circular profile of the cylinder (default 32).
 
 ###Torus
 (not yet but coming)
@@ -47,55 +49,49 @@ cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2});
 
 ###Scale
 <pre>
-scale(2,obj);
-scale([1,2,3],obj);
-obj.scale([1,2,3]);
+scale(2,obj);          // openscad like
+scale([1,2,3],obj);    //      '' 
+obj.scale([1,2,3]);    // object-oriented
 </pre>
 
 ###Rotate
 <pre>
-rotate([90,15,30],obj);
-rotate(90,[1,0.25,0.5],obj);
-obj.rotate([90,0,15]);
+rotate([90,15,30],obj);       // openscad like
+rotate(90,[1,0.25,0.5],obj);  //    ''
+obj.rotate([90,0,15]);        // object-oriented
 </pre>
 
 ###Translate
 <pre>
-translate([0,0,10],obj);
-obj.translate([0,0,10]);
+translate([0,0,10],obj);  // openscad like
+obj.translate([0,0,10]);  // object-oriented
 </pre>
 
 ###Union
 <pre>
-union(sphere(1),cube(0.5));
+union(sphere(1),cube(0.5));  // openscad like
 </pre>
 multiple objects can be added, also arrays.
-
-object-oriented:
 <pre>
-sphere(1).union(cube(0.5));
+sphere(1).union(cube(0.5));  // object-oriented
 </pre>
 
 ###Intersection
 <pre>
-intersection(sphere(1),cube(1));
+intersection(sphere(1),cube(1)); // openscad like
 </pre>
 multiple objects can be intersected, also arrays.
-
-object-oriented:
 <pre>
-sphere(1).intersect(cube(1));
+sphere(1).intersect(cube(1));   // object-oriented
 </pre>
 
 ###Difference (Substraction)
 <pre>
-difference(sphere(1),cube(1));
+difference(sphere(1),cube(1));    // openscad like
 </pre>
 multiple objects can be differentiated (subtracted) from the first element, also arrays.
-
-object-oriented:
 <pre>
-sphere(1).difference(cube(1));
+sphere(1).difference(cube(1));    // object-oriented
 </pre>
 
 ## 2D Primitives
@@ -108,3 +104,5 @@ sphere(1).difference(cube(1));
 
 ## 2D Transformations
 
+## See Also
+[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)
