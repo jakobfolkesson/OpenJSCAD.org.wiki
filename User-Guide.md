@@ -131,7 +131,8 @@ sphere(1).subtract(cube(1));      // object-oriented
 ### Color
 <pre>
 color([1,0.5,0.3],sphere(1));     // openscad like
-sphere(1).setColor(1,0.5,0.3);     // object-oriented
+sphere(1).setColor(1,0.5,0.3);    // object-oriented
+</pre>
 
 ## 2D Primitives
 
