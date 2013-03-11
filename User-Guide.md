@@ -8,6 +8,26 @@ function main() {
    return union(sphere(), ...);
 }
 </pre>
+<pre>
+var w = new Array();
+function a() {
+   w.push(sphere());
+   w.push(cube().translate([2,0,0]);
+}
+function main() {
+    return union(w);
+}
+</pre>
+
+but this does not work:
+<pre>
+var w = new Array();
+w.push(sphere());
+w.push(cube().translate([2,0,0]);
+function main() {
+    return union(w);
+}
+</pre>
 
 ## 3D Primitives
 
