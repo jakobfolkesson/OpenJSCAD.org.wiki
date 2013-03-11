@@ -126,6 +126,13 @@ sphere(1).subtract(cube(1));      // object-oriented
 </pre>
 **Note:** difference() (openscad like) vs substract() (method, object-oriented)
 
+## Miscellaneous
+
+### Color
+<pre>
+color([1,0.5,0.3],sphere(1));     // openscad like
+sphere(1).setColor(1,0.5,0.3);     // object-oriented
+
 ## 2D Primitives
 
 ###Circle
