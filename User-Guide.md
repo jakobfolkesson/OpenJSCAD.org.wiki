@@ -87,6 +87,7 @@ multiple objects can be intersected, also arrays.
 <pre>
 sphere(1).intersect(cube(1));   // object-oriented
 </pre>
+Note: intersection() (openscad like) vs intersect() (method, object-oriented)
 
 ###Difference (Substraction)
 <pre>
@@ -94,8 +95,9 @@ difference(sphere(1),cube(1));    // openscad like
 </pre>
 multiple objects can be differentiated (subtracted) from the first element, also arrays.
 <pre>
-sphere(1).difference(cube(1));    // object-oriented
+sphere(1).subtract(cube(1));      // object-oriented
 </pre>
+Note: difference() (openscad like) vs substract() (method, object-oriented)
 
 ## 2D Primitives
 
