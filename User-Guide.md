@@ -55,7 +55,9 @@ sphere({r: 2, center: true});
 sphere({r: 10, fn: 100 });
 CSG.sphere();   // object-oriented
 </pre>
-whereas fn is the amount of segments to approximate a sphere (default 32).
+whereas fn is the amount of segments to approximate a sphere (default 32, total polygons per sphere fn*fn).
+
+**Note:** creating sphere(s) and then operate with them (e.g. union(), intersection() etc) slows down rendering / construction procedure due the large amount of polygons in use.
 
 ###Cylinder
 
