@@ -2,6 +2,23 @@
 
 Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), which itself was inspired by [OpenSCAD.org](http://openscad.org), and essentially provides a programmers approach to develop 3D models, in particular this enhancement is tuned toward creating models for 3D printing.
 
+## Online vs Offline (Local) 
+
+### Web Browser / GUI (Graphical User Interface)
+[OpenJSCAD.org](http://openjscad.org) contains the editor for you, where you can edit online, and also edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
+
+## CLI (Command-Line Interface)
+
+Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and run ``make install`` in your OpenJSCAD/ folder, which just copies ``openjscad`` (CLI) into ``/usr/local/bin``.
+
+<pre>
+% cd examples
+% openjscad example000.jscad
+% openjscad example000.jscad -otest.stl
+</pre>
+
+which creates ``example000.stl`` or ``test.stl``. 
+
 ## Anatomy of a .jscad File
 
 A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
