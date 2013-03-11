@@ -57,23 +57,23 @@ as all CSG creations, like 3D primitives, have to occur within functions which a
 ###Cube
 
 <pre>
-cube();
+cube();                            // openscad like
 cube(1);
 cube({size: 1});
 cube({size: [1,2,3]});
 cube({size: 1, center: true});
-CSG.cube(); // object-oriented
+CSG.cube();                        // object-oriented
 </pre>
 
 ###Sphere
 
 <pre>
-sphere();
+sphere();                          // openscad like
 sphere(1);
 sphere({r: 2});
 sphere({r: 2, center: true});
 sphere({r: 10, fn: 100 });
-CSG.sphere();   // object-oriented
+CSG.sphere();                      // object-oriented
 </pre>
 whereas fn is the amount of segments to approximate a sphere (default 32, total polygons per sphere fn*fn).
 
@@ -82,7 +82,7 @@ whereas fn is the amount of segments to approximate a sphere (default 32, total 
 ###Cylinder
 
 <pre>
-cylinder({r: 1, h: 10});
+cylinder({r: 1, h: 10});            // openscad like
 cylinder({r1: 3, r2: 0, h: 10});
 cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2, fn: 50});
 CSG.cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2});    // object-oriented
