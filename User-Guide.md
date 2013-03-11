@@ -7,7 +7,7 @@ Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providin
 ### Web Browser / GUI (Graphical User Interface)
 [OpenJSCAD.org](http://openjscad.org) contains the editor for you, where you can edit online, and also edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
 
-## CLI (Command-Line Interface)
+### CLI (Command-Line Interface)
 
 Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and run ``make install`` in your OpenJSCAD/ folder, which just copies ``openjscad`` (CLI) into ``/usr/local/bin``.
 
