@@ -136,8 +136,6 @@ sphere(1).subtract(cube(1));      // object-oriented
 
 ## Converting .scad to .jscad
 
-Essentially whenever named arguments in .scad appear func(a=1), translate it into func({a:1}), for example:
-
 <table><tr><td width=50% valign=top>
 <b>.scad</b>
 <pre>
