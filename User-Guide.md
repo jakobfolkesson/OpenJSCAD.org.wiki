@@ -198,7 +198,7 @@ Essentially whenever named arguments in .scad appear func(a=1), translate it int
 
 * .scad: ``translate([0,0,2]) sphere(size=2,$fn=50);``
 * .jscad (1): ``translate([0,0,2], sphere({size:2,fn:50}));``
-* .jscad (2): ``sphere({size:2,fn:50}).translate([0,0,2]);
+* .jscad (2): ``sphere({size:2,fn:50}).translate([0,0,2]);``
 
 ## See Also
 **[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)**
