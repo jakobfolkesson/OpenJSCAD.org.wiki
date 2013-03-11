@@ -16,7 +16,8 @@ function a() {
    w.push( cube().translate([2,0,0]) );
 }
 function main() {
-    return union(w);
+   a();
+   return union(w);
 }
 </pre>
 
