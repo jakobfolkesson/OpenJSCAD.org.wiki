@@ -8,22 +8,23 @@ function main() {
    return union(sphere(), ...);
 }
 </pre>
+or like this:
 <pre>
 var w = new Array();
 function a() {
-   w.push(sphere());
-   w.push(cube().translate([2,0,0]);
+   w.push( sphere() );
+   w.push( cube().translate([2,0,0]) );
 }
 function main() {
     return union(w);
 }
 </pre>
 
-but this does not work:
+but this does **not work**:
 <pre>
 var w = new Array();
-w.push(sphere());
-w.push(cube().translate([2,0,0]);
+w.push( sphere() );
+w.push( cube().translate([2,0,0]) );
 function main() {
     return union(w);
 }
@@ -107,7 +108,7 @@ multiple objects can be intersected, also arrays.
 <pre>
 sphere(1).intersect(cube(1));   // object-oriented
 </pre>
-Note: intersection() (openscad like) vs intersect() (method, object-oriented)
+**Note:** intersection() (openscad like) vs intersect() (method, object-oriented)
 
 ###Difference (Substraction)
 <pre>
@@ -117,7 +118,7 @@ multiple objects can be differentiated (subtracted) from the first element, also
 <pre>
 sphere(1).subtract(cube(1));      // object-oriented
 </pre>
-Note: difference() (openscad like) vs substract() (method, object-oriented)
+**Note:** difference() (openscad like) vs substract() (method, object-oriented)
 
 ## 2D Primitives
 
