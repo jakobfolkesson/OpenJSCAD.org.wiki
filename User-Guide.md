@@ -5,7 +5,7 @@
 A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
 <pre>
 function main() {
-   return union(sphere(),...);
+   return union(sphere(), ...);
 }
 </pre>
 
