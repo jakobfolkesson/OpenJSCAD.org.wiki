@@ -30,7 +30,7 @@ function main() {
     return union(w);
 }
 </pre>
-as all CSG creations, like 3D primitives, have to occur within functions which are called eventually through main().
+as all CSG creations, like 3D primitives, have to occur within functions which are called eventually through ``main()``.
 
 ## 3D Primitives
 
