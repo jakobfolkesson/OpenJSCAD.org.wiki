@@ -138,7 +138,8 @@ sphere(1).subtract(cube(1));      // object-oriented
 
 Essentially whenever named arguments in .scad appear func(a=1), translate it into func({a:1}), for example:
 
-<table><tr><td width=50% valign=top>**.scad**
+<table><tr><td width=50% valign=top>
+<b>.scad</b>
 <pre>
 union() {
       //cube(size=[30,30,0.1],center=true);
@@ -159,7 +160,7 @@ union() {
 }
 </pre>
 </td><td valign=top>
-**.jscad**
+<b>.jscad</b>
 <pre>
 function main() {  
    var cubes = new Array();
@@ -186,7 +187,7 @@ function main() {
 
 Essentially whenever named arguments in .scad appear func(a=1), translate it into func({a:1}), for example:
 
-* .jsad: ``translate([0,0,2]) sphere(size=2,$fn=50);``
+* .scad: ``translate([0,0,2]) sphere(size=2,$fn=50);``
 * .jscad: ``translate([0,0,2], sphere({size:2,fn:50}));``
 
 ## See Also
