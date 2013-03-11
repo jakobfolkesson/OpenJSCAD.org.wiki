@@ -9,7 +9,8 @@ Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providin
 
 ### CLI (Command-Line Interface)
 
-Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and run ``make install`` in your OpenJSCAD/ folder, which just copies ``openjscad`` (CLI) into ``/usr/local/bin``.
+1. Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and 
+2. run ``make install`` in your OpenJSCAD/ folder, then continue with an example:
 
 <pre>
 % cd examples
