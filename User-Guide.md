@@ -1,6 +1,6 @@
 # User Guide
 
-Welcome to OpenJSCAD.org User & Programming Guide. Just for sake of providing context, OpenJSCAD.org is built on [OpenSCAD.org](http://openscad.org) and [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), and essentially provides a programmers approach to develop 3d models, in particular this enhancement is tuned toward creating models for 3D printing / RepRap.
+Welcome to OpenJSCAD.org User & Programming Guide. Just for sake of providing context, **OpenJSCAD.org** is built on [OpenSCAD.org](http://openscad.org) and [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), and essentially provides a programmers approach to develop 3d models, in particular this enhancement is tuned toward creating models for 3D printing / RepRap.
 
 ## Anatomy of a .jscad File
 
