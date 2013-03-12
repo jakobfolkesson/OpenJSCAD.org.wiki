@@ -62,6 +62,7 @@ cube(1);
 cube({size: 1});
 cube({size: [1,2,3]});
 cube({size: 1, center: true});
+
 CSG.cube();                        // object-oriented
 </pre>
 
@@ -73,6 +74,7 @@ sphere(1);
 sphere({r: 2});
 sphere({r: 2, center: true});
 sphere({r: 10, fn: 100 });
+
 CSG.sphere();                      // object-oriented
 </pre>
 whereas fn is the amount of segments to approximate a sphere (default 32, total polygons per sphere fn*fn).
@@ -85,6 +87,7 @@ whereas fn is the amount of segments to approximate a sphere (default 32, total 
 cylinder({r: 1, h: 10});            // openscad like
 cylinder({r1: 3, r2: 0, h: 10});
 cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2, fn: 50});
+
 CSG.cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2});    // object-oriented
 </pre>
 
@@ -99,6 +102,7 @@ whereas fn is the amount of segments to approximate the circular profile of the 
 <pre>
 scale(2,obj);          // openscad like
 scale([1,2,3],obj);    //      '' 
+
 obj.scale([1,2,3]);    // object-oriented
 </pre>
 
@@ -106,12 +110,14 @@ obj.scale([1,2,3]);    // object-oriented
 <pre>
 rotate([90,15,30],obj);       // openscad like
 rotate(90,[1,0.25,0.5],obj);  //    ''
+
 obj.rotate([90,0,15]);        // object-oriented
 </pre>
 
 ###Translate
 <pre>
 translate([0,0,10],obj);  // openscad like
+
 obj.translate([0,0,10]);  // object-oriented
 </pre>
 
@@ -150,6 +156,7 @@ sphere(1).subtract(cube(1));      // object-oriented
 <pre>
 color([1,0.5,0.3],sphere(1));     // openscad like
 color([1,0.5,0.3],sphere(1),cube(2));
+
 sphere(1).setColor(1,0.5,0.3);    // object-oriented
 </pre>
 
