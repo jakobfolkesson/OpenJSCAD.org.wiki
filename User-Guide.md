@@ -176,13 +176,13 @@ a=1, b=2
 ## Mathematical Functions
 Following OpenSCAD compatible functions are available, aside of the Math.xyz() as of JavaScript:
 <pre>
-sin(a);   // a = 0..360
-cos(a);   //     ''
-asin(a);  // a = 0..1, returns 0..1
-acos(a);  //       ''
-tan(a);   // a = 0..360
-atan(a);  // a = 0..1, returns 0..360
-atan2(a,b); // returns 0..360
+sin(a);                   // a = 0..360
+cos(a);                   //     ''
+asin(a);                  // a = 0..1, returns 0..1
+acos(a);                  //       ''
+tan(a);                   // a = 0..360
+atan(a);                  // a = 0..1, returns 0..360
+atan2(a,b);               // returns 0..360
 ceil(a);
 floor(a);
 abs(a);
@@ -190,8 +190,8 @@ min(a,b);
 max(a,b);
 rands(min,max,vn,seed);   // returns random vectors of vn dimension, seed not yet implemented
 log(a);
-lookup(ix,v);             // ix = index, e.g. v = [[0,100], [10,10], [20,200]] whereas [0] = index, [1] = value
-                          //    return will be linear interpolated (e.g. lookup(5,[[0,100], [10,10], [20,200]]) == 45
+lookup(ix,v);             // ix = index, e.g. v = [ [0,100], [10,10], [20,200] ] whereas [0] = index, [1] = value
+                          //    return will be linear interpolated (e.g. lookup(5,[ [0,100], [10,10], [20,200] ]) == 45
 
 pow(a,b);
 sign(a);                  // -1, 0 or 1
@@ -202,7 +202,7 @@ round(a);
 ## Converting OpenSCAD (.scad) to OpenJSCAD (.jscad)
 
 <table><tr><td width=50% valign=top>
-<b>.scad</b>
+<b>OpenSCAD (.scad)</b>
 <pre>
 union() {
       //cube(size=[30,30,0.1],center=true);
@@ -223,7 +223,7 @@ union() {
 }
 </pre>
 </td><td valign=top>
-<b>.jscad</b>
+<b>OpenJSCAD (.jscad)</b>
 <pre>
 function main() {  
    var cubes = new Array();
