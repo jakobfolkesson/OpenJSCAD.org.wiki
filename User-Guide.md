@@ -197,7 +197,7 @@ min(a,b);
 max(a,b);
 rands(min,max,vn,seed);   // returns random vectors of vn dimension, seed not yet implemented
 log(a);
-lookup(ix,v);             // ix = index, e.g. v = [ [0,100], [10,10], [20,200] ] whereas [0] = index, [1] = value
+lookup(ix,v);             // ix = index, e.g. v = [ [0,100], [10,10], [20,200] ] whereas v[x][0] = index, v[x][1] = value
                           //    return will be linear interpolated (e.g. lookup(5,[ [0,100], [10,10], [20,200] ]) == 45
 
 pow(a,b);
