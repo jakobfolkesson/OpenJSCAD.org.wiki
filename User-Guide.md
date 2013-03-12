@@ -1,4 +1,6 @@
-# User Guide
+# OpenJSCAD User & Programming Guide
+
+**WORK IN PROGRESS**
 
 Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), which itself was inspired by [OpenSCAD.org](http://openscad.org), and essentially provides a programmers approach to develop 3D models, in particular this enhancement is tuned toward creating models for 3D printing.
 
