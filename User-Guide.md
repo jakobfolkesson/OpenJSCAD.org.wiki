@@ -153,6 +153,16 @@ color([1,0.5,0.3],sphere(1),cube(2));
 sphere(1).setColor(1,0.5,0.3);    // object-oriented
 </pre>
 
+### Echo
+<pre>
+a = 1, b = 2;
+echo("a="+a,"b="+b);
+</pre>
+prints out on the JavaScript console:
+<pre>
+a=1, b=2
+</pre>
+
 ## 2D Primitives
 
 ###Circle
@@ -163,7 +173,33 @@ sphere(1).setColor(1,0.5,0.3);    // object-oriented
 
 ## 2D Transformations
 
-## Converting .scad to .jscad
+## Mathematical Functions
+Following OpenSCAD compatible functions are available, aside of the Math.xyz() as of JavaScript:
+<pre>
+sin(a);   // a = 0..360
+cos(a);   //     ''
+asin(a);  // a = 0..1, returns 0..1
+acos(a);  //       ''
+tan(a);   // a = 0..360
+atan(a);  // a = 0..1, returns 0..360
+atan2(a,b); // returns 0..360
+ceil(a);
+floor(a);
+abs(a);
+min(a,b);
+max(a,b);
+rands(min,max,vn,seed);   // returns random vectors of vn dimension, seed not yet implemented
+log(a);
+lookup(ix,v);             // ix = index, e.g. v = [[0,100], [10,10], [20,200]] whereas [0] = index, [1] = value
+                          //    return will be linear interpolated (e.g. lookup(5,[[0,100], [10,10], [20,200]]) == 45
+
+pow(a,b);
+sign(a);                  // -1, 0 or 1
+sqrt(a);
+round(a);
+</pre>
+
+## Converting OpenSCAD (.scad) to OpenJSCAD (.jscad)
 
 <table><tr><td width=50% valign=top>
 <b>.scad</b>
