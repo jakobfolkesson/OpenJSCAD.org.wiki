@@ -273,9 +273,11 @@ The CSG.Connector class is intended to facilitate attaching two solids to each o
 In other words Connector give us the freedom to rotate and translate objects at will without the need to keep track of their positions and boundaries. And if a third party library exposes connectors for its solids, the user of the library does not have to know the actual dimensions or shapes, only the names of the connector properties. 
 
 A CSG.Connector consist of 3 properties:
-*<b>point</b>: a CSG.Vector3D defining the connection point in 3D space
-*<b>axis</b>: a CSG.Vector3D defining the direction vector of the connection (in the case of the servo motor example it would point in the direction of the shaft)
-*<b>normal</b>: a CSG.Vector3D direction vector somewhat perpendicular to axis; this defines the "12 o'clock" orientation of the connection. 
+<ul>
+<li><b>point</b>: a CSG.Vector3D defining the connection point in 3D space
+<li><b>axis</b>: a CSG.Vector3D defining the direction vector of the connection (in the case of the servo motor example it would point in the direction of the shaft)
+<li><b>normal</b>: a CSG.Vector3D direction vector somewhat perpendicular to axis; this defines the "12 o'clock" orientation of the connection. 
+</ul>
 
 When connecting two connectors, the solid is transformed such that the <b>point</b> properties will be identical, the <b>axis</b> properties will have the same direction (or opposite direction if mirror == true), and the <b>normal</b>s match as much as possible. 
 
@@ -316,6 +318,34 @@ var matrix = cube2.properties.myConnector.getTransformationTo(
 cube2 = cube2.transform(matrix);
 
 var result = cube2.union(cube1);
+</pre>
+
+## Bounds & Surface Laying
+The getBounds() function can be used to retrieve the bounding box of an object. getBounds() returns an array with two CSG.Vector3Ds specifying the minimum x,y,z coordinate and the maximum x,y,z coordinate. 
+
+lieFlat() lays an object onto the z=0 surface, in such a way that the z-height is minimized and it is centered around the z axis. This can be useful for CNC milling: it will transform a part of an object into the space of the stock material during milling. Or for 3D printing: it is laid in such a way that it can be printed with minimal number of layers. Instead of lieFlat() the function getTransformationToFlatLying() can be used, which returns a CSG.Matrix4x4 for the transformation.
+
+<pre>
+var cube1 = CSG.cube({radius: 10});
+var cube2 = CSG.cube({radius: 5});
+
+// get the right bound of cube1 and the left bound of cube2:
+var deltax = cube1.getBounds()[1].x - cube2.getBounds()[0].x;
+
+// align cube2 so it touches cube1:
+cube2  = cube2.translate([deltax, 0, 0]);
+
+var cube3 = CSG.cube({radius: [100,120,10]});
+// do some random transformations:
+cube3 = cube3.rotateZ(31).rotateX(50).translate([30,50,20]);
+// now place onto the z=0 plane:
+cube3  = cube3.lieFlat();
+
+// or instead we could have used:
+var transformation = cube3.getTransformationToFlatLying();
+cube3 = cube3.transform(transformation);
+
+return cube3;
 </pre>
 
 ## Miscellaneous
@@ -428,6 +458,254 @@ Essentially whenever named arguments in .scad appear func(a=1), translate it int
 * .scad: ``translate([0,0,2]) sphere(size=2,$fn=50);``
 * .jscad (1): ``translate([0,0,2], sphere({size:2,fn:50}));``
 * .jscad (2): ``sphere({size:2,fn:50}).translate([0,0,2]);``
+
+## Interactive Parametric Models
+
+It is possible to make certain parameters editable in the browser. This allows users not familiar with JavaScript to create customized STL files. 
+
+To do so, add a function getParameterDefinitions() to your .jscad source. This function should return an array with parameter definitions. Currently 4 parameters types are supported: float, int, text and choice. The user edited values of the parameters will be supplied as an object parameter to the main() function of your .jscad file. 
+
+A float, int or text parameter is created by including the following object in the array returned by getParameterDefinitions():
+
+<pre>
+{
+  name: 'width',
+  type: 'float',                      // or 'text' or 'int'
+  default: 1.23,                      // optional, sets the initial value
+  caption: 'Width of the thingy:',    // optional, displayed left of the input field
+                                      // if omitted, the 'name' is displayed (i.e. 'width')
+}
+</pre>
+A 'choice' parameter is created using the following object:
+<pre>
+{
+  name: 'shape',
+  type: 'choice',
+  values: ["TRI", "SQU", "CIR"],               // these are the values that will be supplied to your script
+  captions: ["Triangle", "Square", "Circle"],  // optional, these values are shown in the listbox
+                                               // if omitted, the items in the 'values' array are used
+  caption: 'Shape:',                           // optional, displayed left of the input field
+  default: "SQU",                              // optional, default selected value
+                                               // if omitted, the first item is selected by default
+}
+</pre>
+To use the values add an argument to your main() function. This argument will be supplied an object with the user edited parameter values:
+<pre>
+function main(params)
+{
+  // custom error checking:
+  if(params.width <= 0) throw new Error("Width should be positive!");
+  
+  if(params.shape == "TRI")
+  {
+    // do something
+  }
+}
+</pre>
+A complete example. Copy/paste it into the Playground at the top of this page to see how it works:
+<pre>
+function getParameterDefinitions() {
+  return [
+    {
+      name: 'width', 
+      type: 'float', 
+      default: 10,
+      caption: "Width of the cube:", 
+    },
+    {
+      name: 'height', 
+      type: 'float', 
+      default: 14,
+      caption: "Height of the cube:", 
+    },
+    {
+      name: 'depth', 
+      type: 'float', 
+      default: 7,
+      caption: "Depth of the cube:", 
+    },
+    {
+      name: 'rounded', 
+      type: 'choice',
+      caption: 'Round the corners?',
+      values: [0, 1],
+      captions: ["No thanks", "Yes please"], 
+      default: 1,
+    },
+  ];
+}
+
+function main(params) {
+  var result;
+  if(params.rounded == 1)
+  {
+    result = CSG.roundedCube({radius: [params.width, params.height, params.depth], roundradius: 2, resolution: 32});
+  }
+  else
+  {
+    result = CSG.cube({radius: [params.width, params.height, params.depth]});
+  }
+  return result;
+}
+</pre>
+
+or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/example032.jscad">example032.jscad</a> (gear demo) for another example of interactive parameters.
+
+## Orthonormal Basis
+
+An orthonormal basis can be used to convert 3D points to 2D points by projecting them onto a 3D plane. An orthonormal basis is constructed from a given plane. Optionally a 'right hand' vector can be given, this will become the x axis of the two dimensional plane. If no right hand vector is given, a random one is chosen. 
+
+CSG.OrthoNormalBasis.Z0Plane() creates an orthonormal basis for the z=0 plane. This transforms (xx,yy,zz) 3D coordinates into the 2D (xx, yy) coordinates, or vice versa from (xx, yy) into (xx, yy, 0). 
+
+Use to2D() and line3Dto2D() to convert from the 3D space to the 2D plane. Use to3D() and line2Dto3D() to convert the other way. 
+
+getProjectionMatrix() gives the projection matrix to transform into the orthonormal basis. getInverseProjectionMatrix() gives the matrix to transform back into the original basis.
+
+<pre>
+// construct a plane:
+var plane = CSG.Plane.fromNormalAndPoint([1,1,0], [0,0,1]);
+var orthobasis = new CSG.OrthoNormalBasis(plane);
+// or if we would like a specific right hand vector: 
+// var orthobasis = new CSG.OrthoNormalBasis(plane, [0,0,1]);
+
+var point3d = new CSG.Vector3D(1,5,7);
+var point2d = orthobasis.to2D(point3d);
+var projected = orthobasis.to3D(point2d);
+</pre>
+
+## 2D & 3D Math
+
+There are utility classes for many 2D and 3D operations. Below is a quick summary, for details view the source of csg.js:
+<pre>
+// --------- Vector3D ---------------------
+var vec1 = new CSG.Vector3D(1,2,3);       // 3 arguments
+var vec2 = new CSG.Vector3D( [1,2,3] );   // 1 array argument
+var vec3 = new CSG.Vector3D(vec2);        // cloning a vector
+// get the values as: vec1.x, vec.y, vec1.z
+// vector math. All operations return a new vector, the original is unmodified!
+// vectors cannot be modified. Instead you should create a new vector.
+vec.negated()
+vec.abs()
+vec.plus(othervector)
+vec.minus(othervector)
+vec.times(3.0)
+vec.dividedBy(-5)
+vec.dot(othervector)
+vec.lerp(othervector, t)  // linear interpolation (0 <= t <= 1)
+vec.length()
+vec.lengthSquared()       // == vec.length()^2
+vec.unit()
+vec.cross(othervector)    // cross product: returns a vector perpendicular to both
+vec.distanceTo(othervector)
+vec.distanceToSquared(othervector)  // == vec.distanceTo(othervector)^2
+vec.equals(othervector)
+vec.multiply4x4(matrix4x4)   // right multiply by a 4x4 matrix
+vec.min(othervector)        // returns a new vector with the minimum x,y and z values
+vec.max(othervector)        // returns a new vector with the maximum x,y and z values
+
+// --------- Vector2D ---------------------
+var vec1 = new CSG.Vector2D(1,2);       // 2 arguments
+var vec2 = new CSG.Vector2D( [1,2] );   // 1 array argument
+var vec3 = new CSG.Vector2D(vec2);      // cloning a vector
+// vector math. All operations return a new vector, the original is unmodified!
+vec.negated()
+vec.abs()
+vec.plus(othervector)
+vec.minus(othervector)
+vec.times(3.0)
+vec.dividedBy(-5)
+vec.dot(othervector)
+vec.lerp(othervector, t)  // linear interpolation (0 <= t <= 1)
+vec.length()
+vec.lengthSquared()       // == vec.length()^2
+vec.unit()
+vec.normal()              // returns a 90 degree clockwise rotated vector
+vec.distanceTo(othervector)
+vec.distanceToSquared(othervector)  // == vec.distanceTo(othervector)^2
+vec.cross(othervector)    // 2D cross product: returns a scalar
+vec.equals(othervector)
+vec.min(othervector)        // returns a new vector with the minimum x and y values
+vec.max(othervector)        // returns a new vector with the maximum x and y values
+vec.multiply4x4(matrix4x4)   // right multiply by a 4x4 matrix
+vec.toVector3D(z)         // convert to a vector3D by adding a z coordinate
+vec.angleDegrees()        // returns the angle of the vector: [1,0] = 0 degrees, [0, 1] = 90 degrees, etc
+vec.angleRadians()        // ditto in radians
+var vec = CSG.Vector2D.fromAngleDegrees(degrees);  // returns a vector at the specified angle
+var vec = CSG.Vector2D.fromAngleRadians(radians);  // returns a vector at the specified angle
+
+// --------- Matrix4x4 ---------------------
+var m1 = new CSG.Matrix4x4();          // unity matrix
+var m2 = new CSG.Matrix4x4( [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] );
+  // elements are passed in row order
+var result = m1.plus(m2); 
+var result = m1.minus(m2);
+var result = m1.multiply(m2);
+// matrix vector multiplication (vectors are padded with zeroes to get a 4x1 vector):
+var vec3d = m1.rightMultiply1x3Vector(vec3d);  // matrix * vector 
+var vec3d = m1.leftMultiply1x3Vector(vec3d);   // vector * matrix
+var vec2d = m1.rightMultiply1x2Vector(vec2d);  // matrix * vector 
+var vec2d = m1.leftMultiply1x2Vector(vec2d);   // vector * matrix
+// common transformation matrices:
+var m = CSG.Matrix4x4.rotationX(degrees);      // matrix for rotation about X axis
+var m = CSG.Matrix4x4.rotationY(degrees);      // matrix for rotation about Y axis
+var m = CSG.Matrix4x4.rotationZ(degrees);      // matrix for rotation about Z axis
+var m = CSG.Matrix4x4.rotation(rotationCenter, rotationAxis, degrees); // rotation about arbitrary point and axis
+var m = CSG.Matrix4x4.translation(vec3d);      // translation
+var m = CSG.Matrix4x4.scaling(vec3d);          // scale
+var m = CSG.Matrix4x4.mirroring(plane);        // mirroring in a plane; the argument must be a CSG.Plane
+// matrix transformations can be concatenated:
+var transform = CSG.Matrix4x4.rotationX(20).multiply(CSG.Matrix4x4.rotationY(30));
+// Use a CSG solid's transform() method to apply the transformation to a CSG solid
+
+// ------------ Plane --------------------------
+// a 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w 
+// the plane passes through normal.times(w)
+var plane1 = new CSG.Plane(normal, w);         
+// Or we can construct a plane from 3 points:
+var plane2 = CSG.Plane.fromPoints(p1, p2, p3);
+// Or from a normal vector and 1 point:
+var plane3 = CSG.Plane.fromNormalAndPoint(normal, point);
+// Flip a plane (front side becomes back side):
+var plane4 = plane3.flipped();
+// Apply transformations (rotation, scaling, translation):
+var transformed = plane3.transformed(matrix4x4);  // argument is a CSG.Matrix4x4
+// Intersection of plane and 3d line:
+var point = plane3.intersectWithLine(line);        // argument is CSG.Line3D, returns a CSG.Vector3D
+// Intersection of 2 planes:
+var line = plane3.intersectWithPlane(plane);       // argument is another CSG.Plane, returns a CSG.Line3D
+// Distance to point:
+var w = signedDistanceToPoint(point);             // argument is CSG.Vector3D, returns a float (positive
+                                                  //    if in front of plane, negative if in back)
+
+// ------------ Line3D --------------------------
+// A line in 3d space is represented by a point and a direction vector.
+// Direction should be a unit vector. Point can be any point on the line:
+var line = new CSG.Line3D(point, direction);      // argumenst are CSG.Vector3D
+// or by giving two points:
+var line = CSG.Line3D.fromPoints(p1, p2);         // argumenst are CSG.Vector3D
+var point = intersectWithPlane(plane);            // == plane.intersectWithLine(this)
+var line2 = line.reverse();                       // same line but reverse direction
+var line2 = line.transform(matrix4x4);            // for rotation, scaling, etc
+var p = line.closestPointOnLine(point);           // project point onto the line
+var d = line.distanceToPoint(point);
+
+// ------------ Line2D --------------------------
+// A line in 2d space is represented by a normal vector and a distance w to the
+// origin along the normal vector
+// A line in 2d space is represented by a point and a direction vector.
+// Direction should be a unit vector. Point can be any point on the line:
+var line = new CSG.Line2D(CSG.Line2D(normal,w));
+// or by giving two points:
+var line = CSG.Line2D.fromPoints(p1, p2);         // argumenst are CSG.Vector2D
+var line2 = line.reverse();                       // same line but reverse direction
+var line2 = line.transform(matrix4x4);            // for rotation, scaling, etc
+var point = line.origin();                        // returns the point closest to the origin
+var dir = line.direction();                       // direction vector (CSG.Vector2D)
+var x = line.xAtY(y);                             // returns the x coordinate of the line at given y coordinate
+var d = absDistanceToPoint(point);                // returns the absolute distance between a point and the line
+var p = line.closestPoint(point);                 // projection of point onto the line
+var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
+</pre>
 
 ## See Also
 **[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)**
