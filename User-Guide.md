@@ -711,5 +711,4 @@ var p = line.closestPoint(point);                 // projection of point onto th
 var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
 </pre>
 
-## See Also
-**[OpenJsCad Object Oriented Programming Guide](http://joostn.github.com/OpenJsCad/)**
+-- End of User Guide --
