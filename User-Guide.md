@@ -498,7 +498,7 @@ To use the values add an argument to your main() function. This argument will be
 function main(params)
 {
   // custom error checking:
-  if(params.width <= 0) throw new Error("Width should be positive!");
+  if(params.width &lt;= 0) throw new Error("Width should be positive!");
   
   if(params.shape == "TRI")
   {
@@ -595,7 +595,7 @@ vec.minus(othervector)
 vec.times(3.0)
 vec.dividedBy(-5)
 vec.dot(othervector)
-vec.lerp(othervector, t)  // linear interpolation (0 <= t <= 1)
+vec.lerp(othervector, t)  // linear interpolation (0 &lt;= t &lt;= 1)
 vec.length()
 vec.lengthSquared()       // == vec.length()^2
 vec.unit()
@@ -619,7 +619,7 @@ vec.minus(othervector)
 vec.times(3.0)
 vec.dividedBy(-5)
 vec.dot(othervector)
-vec.lerp(othervector, t)  // linear interpolation (0 <= t <= 1)
+vec.lerp(othervector, t)  // linear interpolation (0 &lt;= t &lt;= 1)
 vec.length()
 vec.lengthSquared()       // == vec.length()^2
 vec.unit()
