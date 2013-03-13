@@ -580,8 +580,8 @@ var projected = orthobasis.to3D(point2d);
 ## 2D & 3D Math
 
 There are utility classes for many 2D and 3D operations. Below is a quick summary, for details view the source of csg.js:
+### Vector3D
 <pre>
-// --------- Vector3D ---------------------
 var vec1 = new CSG.Vector3D(1,2,3);       // 3 arguments
 var vec2 = new CSG.Vector3D( [1,2,3] );   // 1 array argument
 var vec3 = new CSG.Vector3D(vec2);        // cloning a vector
@@ -606,8 +606,9 @@ vec.equals(othervector)
 vec.multiply4x4(matrix4x4)   // right multiply by a 4x4 matrix
 vec.min(othervector)        // returns a new vector with the minimum x,y and z values
 vec.max(othervector)        // returns a new vector with the maximum x,y and z values
-
-// --------- Vector2D ---------------------
+</pre>
+### Vector2D
+<pre>
 var vec1 = new CSG.Vector2D(1,2);       // 2 arguments
 var vec2 = new CSG.Vector2D( [1,2] );   // 1 array argument
 var vec3 = new CSG.Vector2D(vec2);      // cloning a vector
@@ -636,8 +637,9 @@ vec.angleDegrees()        // returns the angle of the vector: [1,0] = 0 degrees,
 vec.angleRadians()        // ditto in radians
 var vec = CSG.Vector2D.fromAngleDegrees(degrees);  // returns a vector at the specified angle
 var vec = CSG.Vector2D.fromAngleRadians(radians);  // returns a vector at the specified angle
-
-// --------- Matrix4x4 ---------------------
+</pre>
+## Matrix4x4
+<pre>
 var m1 = new CSG.Matrix4x4();          // unity matrix
 var m2 = new CSG.Matrix4x4( [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] );
   // elements are passed in row order
@@ -660,8 +662,9 @@ var m = CSG.Matrix4x4.mirroring(plane);        // mirroring in a plane; the argu
 // matrix transformations can be concatenated:
 var transform = CSG.Matrix4x4.rotationX(20).multiply(CSG.Matrix4x4.rotationY(30));
 // Use a CSG solid's transform() method to apply the transformation to a CSG solid
-
-// ------------ Plane --------------------------
+</pre>
+## Plane
+<pre>
 // a 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w 
 // the plane passes through normal.times(w)
 var plane1 = new CSG.Plane(normal, w);         
@@ -680,8 +683,9 @@ var line = plane3.intersectWithPlane(plane);       // argument is another CSG.Pl
 // Distance to point:
 var w = signedDistanceToPoint(point);             // argument is CSG.Vector3D, returns a float (positive
                                                   //    if in front of plane, negative if in back)
-
-// ------------ Line3D --------------------------
+</pre>
+## Line3D
+<pre>
 // A line in 3d space is represented by a point and a direction vector.
 // Direction should be a unit vector. Point can be any point on the line:
 var line = new CSG.Line3D(point, direction);      // argumenst are CSG.Vector3D
@@ -692,8 +696,9 @@ var line2 = line.reverse();                       // same line but reverse direc
 var line2 = line.transform(matrix4x4);            // for rotation, scaling, etc
 var p = line.closestPointOnLine(point);           // project point onto the line
 var d = line.distanceToPoint(point);
-
-// ------------ Line2D --------------------------
+</pre>
+## Line2D
+<pre>
 // A line in 2d space is represented by a normal vector and a distance w to the
 // origin along the normal vector
 // A line in 2d space is represented by a point and a direction vector.
