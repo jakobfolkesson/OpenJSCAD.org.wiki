@@ -638,7 +638,7 @@ vec.angleRadians()        // ditto in radians
 var vec = CSG.Vector2D.fromAngleDegrees(degrees);  // returns a vector at the specified angle
 var vec = CSG.Vector2D.fromAngleRadians(radians);  // returns a vector at the specified angle
 </pre>
-## Matrix4x4
+### Matrix4x4
 <pre>
 var m1 = new CSG.Matrix4x4();          // unity matrix
 var m2 = new CSG.Matrix4x4( [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] );
@@ -663,7 +663,7 @@ var m = CSG.Matrix4x4.mirroring(plane);        // mirroring in a plane; the argu
 var transform = CSG.Matrix4x4.rotationX(20).multiply(CSG.Matrix4x4.rotationY(30));
 // Use a CSG solid's transform() method to apply the transformation to a CSG solid
 </pre>
-## Plane
+### Plane
 <pre>
 // a 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w 
 // the plane passes through normal.times(w)
@@ -684,7 +684,7 @@ var line = plane3.intersectWithPlane(plane);       // argument is another CSG.Pl
 var w = signedDistanceToPoint(point);             // argument is CSG.Vector3D, returns a float (positive
                                                   //    if in front of plane, negative if in back)
 </pre>
-## Line3D
+### Line3D
 <pre>
 // A line in 3d space is represented by a point and a direction vector.
 // Direction should be a unit vector. Point can be any point on the line:
