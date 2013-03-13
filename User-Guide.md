@@ -715,7 +715,5 @@ var d = absDistanceToPoint(point);                // returns the absolute distan
 var p = line.closestPoint(point);                 // projection of point onto the line
 var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
 </pre>
-
-
-
+<br><br><br><br>
 <div align=center>-- End of User Guide --</div>
