@@ -716,4 +716,6 @@ var p = line.closestPoint(point);                 // projection of point onto th
 var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
 </pre>
 
--- End of User Guide --
+
+
+<div align=center>-- End of User Guide --</div>
