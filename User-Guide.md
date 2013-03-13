@@ -580,6 +580,7 @@ var projected = orthobasis.to3D(point2d);
 ## 2D & 3D Math
 
 There are utility classes for many 2D and 3D operations. Below is a quick summary, for details view the source of csg.js:
+
 ### Vector3D
 <pre>
 var vec1 = new CSG.Vector3D(1,2,3);       // 3 arguments
@@ -607,6 +608,7 @@ vec.multiply4x4(matrix4x4)   // right multiply by a 4x4 matrix
 vec.min(othervector)        // returns a new vector with the minimum x,y and z values
 vec.max(othervector)        // returns a new vector with the maximum x,y and z values
 </pre>
+
 ### Vector2D
 <pre>
 var vec1 = new CSG.Vector2D(1,2);       // 2 arguments
@@ -638,6 +640,7 @@ vec.angleRadians()        // ditto in radians
 var vec = CSG.Vector2D.fromAngleDegrees(degrees);  // returns a vector at the specified angle
 var vec = CSG.Vector2D.fromAngleRadians(radians);  // returns a vector at the specified angle
 </pre>
+
 ### Matrix4x4
 <pre>
 var m1 = new CSG.Matrix4x4();          // unity matrix
@@ -663,6 +666,7 @@ var m = CSG.Matrix4x4.mirroring(plane);        // mirroring in a plane; the argu
 var transform = CSG.Matrix4x4.rotationX(20).multiply(CSG.Matrix4x4.rotationY(30));
 // Use a CSG solid's transform() method to apply the transformation to a CSG solid
 </pre>
+
 ### Plane
 <pre>
 // a 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w 
@@ -697,7 +701,8 @@ var line2 = line.transform(matrix4x4);            // for rotation, scaling, etc
 var p = line.closestPointOnLine(point);           // project point onto the line
 var d = line.distanceToPoint(point);
 </pre>
-## Line2D
+
+### Line2D
 <pre>
 // A line in 2d space is represented by a normal vector and a distance w to the
 // origin along the normal vector
