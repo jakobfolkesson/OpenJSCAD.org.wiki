@@ -399,7 +399,7 @@ Following OpenSCAD compatible functions are available, aside of the Math.xyz() a
 <pre>
 sin(a);                   // a = 0..360
 cos(a);                   //     ''
-asin(a);                  // a = 0..1, returns 0..1
+asin(a);                  // a = 0..1, returns 0..360
 acos(a);                  //       ''
 tan(a);                   // a = 0..360
 atan(a);                  // a = 0..1, returns 0..360
