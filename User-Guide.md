@@ -13,10 +13,10 @@ Assuming you cloned the depository:
 <pre>
 % git clone git@github.com:Spiritdude/OpenJSCAD.org.git
 % cd OpenJSCAD.org
+% make install
 </pre>
 
-1. Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and 
-2. run ``make install`` in your OpenJSCAD/ folder, then continue with an example:
+then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as well, then continue with an example:
 
 <pre>
 % cd examples
