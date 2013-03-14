@@ -5,7 +5,9 @@ Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providin
 ## Online vs Offline (Local) 
 
 ### Web Browser / GUI (Graphical User Interface)
-**[OpenJSCAD.org](http://openjscad.org)** contains the editor for you, where you can edit online, and also edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
+**[OpenJSCAD.org](http://openjscad.org)** contains the editor for you, where you can 
+* edit online, and also 
+* edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
 
 ### CLI (Command-Line Interface)
 
