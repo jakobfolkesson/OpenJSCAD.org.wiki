@@ -66,6 +66,7 @@ All rounded solids have a 'fn' or 'resolution' parameter which controls tesselat
 
 ###Cube
 
+Cube or rather boxes can be created like this:
 <pre>
 cube();                            // openscad like
 cube(1);
@@ -88,6 +89,7 @@ CSG.roundedCube({
 
 ###Sphere
 
+Spheres can be created like this:
 <pre>
 sphere();                          // openscad like
 sphere(1);
@@ -108,6 +110,7 @@ whereas fn is the amount of segments to approximate a sphere (default 32, total 
 
 ###Cylinder
 
+Cylinders and cones can be created like this:
 <pre>
 cylinder({r: 1, h: 10});            // openscad like
 cylinder({r1: 3, r2: 0, h: 10});
@@ -142,6 +145,7 @@ whereas fn is the amount of segments to approximate the circular profile of the 
 ## 3D Transformations
 
 ###Scale
+
 <pre>
 scale(2,obj);          // openscad like
 scale([1,2,3],obj);    //      '' 
