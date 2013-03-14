@@ -507,13 +507,11 @@ A 'choice' parameter is created using the following object:
 </pre>
 To use the values add an argument to your main() function. This argument will be supplied an object with the user edited parameter values:
 <pre>
-function main(params)
-{
+function main(params) {
   // custom error checking:
   if(params.width &lt;= 0) throw new Error("Width should be positive!");
   
-  if(params.shape == "TRI")
-  {
+  if(params.shape == "TRI") {
     // do something
   }
 }
@@ -522,43 +520,18 @@ A complete example. Copy/paste it into the Playground at the top of this page to
 <pre>
 function getParameterDefinitions() {
   return [
-    {
-      name: 'width', 
-      type: 'float', 
-      default: 10,
-      caption: "Width of the cube:", 
-    },
-    {
-      name: 'height', 
-      type: 'float', 
-      default: 14,
-      caption: "Height of the cube:", 
-    },
-    {
-      name: 'depth', 
-      type: 'float', 
-      default: 7,
-      caption: "Depth of the cube:", 
-    },
-    {
-      name: 'rounded', 
-      type: 'choice',
-      caption: 'Round the corners?',
-      values: [0, 1],
-      captions: ["No thanks", "Yes please"], 
-      default: 1,
-    },
+    { name: 'width', type: 'float', default: 10, caption: "Width of the cube:" },
+    { name: 'height', type: 'float', default: 14, caption: "Height of the cube:" },
+    { name: 'depth', type: 'float', default: 7, caption: "Depth of the cube:" },
+    { name: 'rounded', type: 'choice', caption: 'Round the corners?', values: [0, 1], captions: ["No thanks", "Yes please"], default: 1 },
   ];
 }
 
 function main(params) {
   var result;
-  if(params.rounded == 1)
-  {
+  if(params.rounded == 1) {
     result = CSG.roundedCube({radius: [params.width, params.height, params.depth], roundradius: 2, resolution: 32});
-  }
-  else
-  {
+  } else {
     result = CSG.cube({radius: [params.width, params.height, params.depth]});
   }
   return result;
