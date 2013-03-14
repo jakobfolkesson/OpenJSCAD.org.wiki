@@ -12,7 +12,7 @@ Welcome to **OpenJSCAD.org User & Programming Guide**. Just for sake of providin
 Assuming you cloned the depository:
 <pre>
 % git clone git@github.com:Spiritdude/OpenJSCAD.org.git
-% cd OpenJSCAD.org/
+% cd OpenJSCAD.org
 </pre>
 
 1. Install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) and 
