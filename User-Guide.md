@@ -79,7 +79,7 @@ CSG.cube({
   center: [0, 0, 0],
   radius: [1, 1, 1]
 });
-CSG.roundedCube({
+CSG.roundedCube({                  // rounded cube
   center: [0, 0, 0],
   radius: 1,
   roundradius: 0.2,
@@ -119,17 +119,17 @@ cylinder({start: [0,0,0], end: [0,0,10], r1: 1, r2: 2, fn: 50});
 CSG.cylinder({                      // object-oriented
   start: [0, -1, 0],
   end: [0, 1, 0],
-  radius: 1,
+  radius: 1,                        // true cylinder
   resolution: 16
 });
 CSG.cylinder({
   start: [0, -1, 0],
   end: [0, 1, 0],
-  radiusStart: 1,
+  radiusStart: 1,                   // start- and end radius defined, partial cones
   radiusEnd: 2,
   resolution: 16
 });
-CSG.roundedCylinder({
+CSG.roundedCylinder({               // and its rounded version
   start: [0, -1, 0],
   end: [0, 1, 0],
   radius: 1,
