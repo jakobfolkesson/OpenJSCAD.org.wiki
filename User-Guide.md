@@ -516,7 +516,7 @@ function main(params) {
   }
 }
 </pre>
-A complete example. Copy/paste it into the Playground at the top of this page to see how it works:
+A complete example:
 <pre>
 function getParameterDefinitions() {
   return [
