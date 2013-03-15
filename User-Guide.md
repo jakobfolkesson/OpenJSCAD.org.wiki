@@ -259,7 +259,7 @@ CAG.roundedRectangle({center: [0,0], radius: [w/2, h/2], roundradius: 1, resolut
 <pre>
 // openscad like (not yet, coming soon)
 
-var shape1 = CAG.fromPoints([[0,0], [5,0], [3,5], [0,5]]);    // object-oriented
+var shape1 = CAG.fromPoints([ [0,0], [5,0], [3,5], [0,5] ]);    // object-oriented
 </pre>
 
 ## 2D Transformations
@@ -327,6 +327,7 @@ Extrude the path by following it with a rectangle (upright, perpendicular to the
 * height: height of the extrusion in the z direction
 *resolution: number of segments per 360 degrees for the curve in a corner
 * roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+
 <pre>
 var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
