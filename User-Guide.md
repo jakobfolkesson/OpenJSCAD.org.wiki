@@ -230,6 +230,22 @@ sphere(1).subtract(cube(1));      // object-oriented
 </pre>
 **Note:** difference() (openscad like) vs substract() (method, object-oriented)
 
+## Extruding / Extrusion
+
+Extruding 2D shapes into 3D:
+### linear_extrude() (openscad like)
+<pre>
+// openscad like
+linear_extrude({height: 10, center: true, twist: 360, slices: 20}, obj);
+</pre>
+
+### extrude() method (object-oriented)
+Linear extrusion of 2D shape, with optional twist. The 2d shape is placed in in z=0 plane and extruded into direction &lt;offset&gt; (a CSG.Vector3D). The final face is rotated <twistangle> degrees. Rotation is done around the origin of the 2d shape (i.e. x=0, y=0) twiststeps determines the resolution of the twist (should be >= 1), returns a CSG object:
+<pre>
+// object-oriented
+extruded = cag.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
+</pre>
+
 ## Expansion & Contraction
 Expansion can be seen as the 3D convolution of an object with a sphere. Contraction is the reverse: the area outside the solid is expanded, and this is then subtracted from the solid. 
 
