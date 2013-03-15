@@ -257,9 +257,9 @@ CAG.roundedRectangle({center: [0,0], radius: [w/2, h/2], roundradius: 1, resolut
 ### Polygon
 
 <pre>
-polygon([[0,0],[3,0],[3,3]]);                // openscad like
-polygon({ points: [[0,0],[3,0],[3,3]] });                    
-polygon({ points: [[0,0],[3,0],[3,3],[0,6]], paths: [[0,1,2],[1,2,3]] }); // multiple paths not yet implemented
+polygon([ [0,0],[3,0],[3,3] ]);                // openscad like
+polygon({ points: [ [0,0],[3,0],[3,3] ] });                    
+polygon({ points: [ [0,0],[3,0],[3,3],[0,6] ], paths: [ [0,1,2],[1,2,3] ] }); // multiple paths not yet implemented
 
 var shape1 = CAG.fromPoints([ [0,0],[5,0],[3,5],[0,5] ]);    // object-oriented
 </pre>
