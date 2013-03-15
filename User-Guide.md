@@ -262,7 +262,7 @@ CAG.roundedRectangle({center: [0,0], radius: 12, roundradius: 1, resolution: 4})
 
 (coming soon) 
 
-### Extruding / Extrusion
+## Extruding / Extrusion
 
 Extruding 2D shapes into 3D:
 <pre>
