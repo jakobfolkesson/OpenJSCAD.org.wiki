@@ -415,6 +415,7 @@ CAG.circle({center: [0,0], radius: 3, resolution: 32});   // object-oriented
 <pre>
 square();                                   // openscad like
 square(1);
+square([2,3]);
 square({size: [2,4], center: true});        // center: false (default)
 
 CAG.rectangle({center: [0,0], radius: 10}); // object-oriented, whereas r = side-length of square
