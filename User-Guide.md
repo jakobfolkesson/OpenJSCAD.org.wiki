@@ -267,7 +267,10 @@ CAG.roundedRectangle({center: [0,0], radius: [w/2, h/2], roundradius: 1, resolut
 Extruding 2D shapes into 3D:
 <pre>
 // openscad like
-linear_extrude({height: 10, center: true, twist: 360, slices: 20}, circle(2));
+linear_extrude({ height: 10 }, square());
+linear_extrude({ height: 10, twist: 90 }, square([1,2]));
+linear_extrude({ height: 10, center: true, twist: 360, slices: 50}, translate([2,0,0], square([1,2])) );
+linear_extrude({ height: 10, center: true, twist: 360, slices: 50}, square([1,2]).translate([2,0,0]) );
 </pre>
 
 Linear extrusion of 2D shape, with optional twist. The 2d shape is placed in in z=0 plane and extruded into direction &lt;offset&gt; (a CSG.Vector3D). The final face is rotated <twistangle> degrees. Rotation is done around the origin of the 2d shape (i.e. x=0, y=0) twiststeps determines the resolution of the twist (should be >= 1), returns a CSG object:
