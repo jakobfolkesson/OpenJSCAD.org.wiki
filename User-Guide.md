@@ -230,12 +230,44 @@ sphere(1).subtract(cube(1));      // object-oriented
 </pre>
 **Note:** difference() (openscad like) vs substract() (method, object-oriented)
 
+## 2D Primitives
+
+###Circle
+
+<pre>
+circle();                        // openscad like
+circle(1); 
+circle({r: 2, fn:5});
+circle({r: 3, center: true});    // center: false (default)
+
+CAG.circle({center: [0,0], radius: 3, resolution: 32});   // object-oriented
+</pre>
+
+###Square / Rectangle
+<pre>
+square();                                   // openscad like
+square(1);
+square([2,3]);
+square({size: [2,4], center: true});        // center: false (default)
+
+CAG.rectangle({center: [0,0], radius: 10}); // object-oriented, whereas r = side-length of square
+CAG.roundedRectangle({center: [0,0], radius: 12, roundradius: 1, resolution: 4});
+</pre>
+
+### Polygon
+
+(coming soon)
+
+## 2D Transformations
+
+(coming soon) 
+
 ### Extruding / Extrusion
 
 Extruding 2D shapes into 3D:
 <pre>
 // openscad like
-linear_extrude({height: 10, center: true, twist: 360, slices: 20}, obj);
+linear_extrude({height: 10, center: true, twist: 360, slices: 20}, circle(2));
 </pre>
 
 Linear extrusion of 2D shape, with optional twist. The 2d shape is placed in in z=0 plane and extruded into direction &lt;offset&gt; (a CSG.Vector3D). The final face is rotated <twistangle> degrees. Rotation is done around the origin of the 2d shape (i.e. x=0, y=0) twiststeps determines the resolution of the twist (should be >= 1), returns a CSG object:
@@ -398,33 +430,6 @@ prints out on the JavaScript console:
 a=1, b=2
 </pre>
 
-## 2D Primitives
-
-###Circle
-
-<pre>
-circle();                        // openscad like
-circle(1); 
-circle({r: 2, fn:5});
-circle({r: 3, center: true});    // center: false (default)
-
-CAG.circle({center: [0,0], radius: 3, resolution: 32});   // object-oriented
-</pre>
-
-###Square / Rectangle
-<pre>
-square();                                   // openscad like
-square(1);
-square([2,3]);
-square({size: [2,4], center: true});        // center: false (default)
-
-CAG.rectangle({center: [0,0], radius: 10}); // object-oriented, whereas r = side-length of square
-CAG.roundedRectangle({center: [0,0], radius: 12, roundradius: 1, resolution: 4});
-</pre>
-
-### Polygon
-
-## 2D Transformations
 
 ## Mathematical Functions
 Following OpenSCAD compatible functions are available, aside of the Math.xyz() as of JavaScript:
