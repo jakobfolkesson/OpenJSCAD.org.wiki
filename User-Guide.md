@@ -285,14 +285,14 @@ A path can be converted to a CAG in two ways:
 
 Creating a 3D solid is currently supported by the rectangularExtrude() function. This creates a 3D shape by following the path with a 2D rectangle (upright, perpendicular to the path direction):
 <pre>
-var path = new CSG.Path2D([[10,10], [-10,10]], /* closed = */ false);
-var anotherpath = new CSG.Path2D([[-10,-10]]);
+var path = new CSG.Path2D([ [10,10], [-10,10] ], /* closed = */ false);
+var anotherpath = new CSG.Path2D([ [-10,-10] ]);
 path = path.concat(anotherpath);
 path = path.appendPoint([10,-10]);
 path = path.close(); // close the path
 
 // of course we could simply have done:
-// var path = new CSG.Path2D([[10,10], [-10,10], [-10,-10], [10,-10]], /* closed = */ true);
+// var path = new CSG.Path2D([ [10,10], [-10,10], [-10,-10], [10,-10] ], /* closed = */ true);
 
 // We can make arcs and circles:
 var curvedpath = CSG.Path2D.arc({
@@ -320,13 +320,14 @@ Linear extrusion of 2D shape, with optional twist. The 2d shape is placed in in 
 // object-oriented
 var c = CAG.circle({radius: 3});
 extruded = c.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
+</pre>
 
-// Extrude the path by following it with a rectangle (upright, perpendicular to the path direction)
-// Returns a CSG solid
-//   width: width of the extrusion, in the z=0 plane
-//   height: height of the extrusion in the z direction
-//   resolution: number of segments per 360 degrees for the curve in a corner
-//   roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+Extrude the path by following it with a rectangle (upright, perpendicular to the path direction), returns a CSG solid
+* width: width of the extrusion, in the z=0 plane
+* height: height of the extrusion in the z direction
+*resolution: number of segments per 360 degrees for the curve in a corner
+* roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+<pre>
 var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
 </pre>
