@@ -250,7 +250,7 @@ square(1);                                  // 1x1
 square([2,3]);                              // 2x3
 square({size: [2,4], center: true});        // 2x4, center: false (default)
 
-CAG.rectangle({center: [0,0], radius: [w/2, h/2]});   // object-oriented, whereas r = side-length of square
+CAG.rectangle({center: [0,0], radius: [w/2, h/2]});   // object-oriented, whereas w or h = side-length of square
 CAG.roundedRectangle({center: [0,0], radius: [w/2, h/2], roundradius: 1, resolution: 4});
 </pre>
 
