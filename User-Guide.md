@@ -803,7 +803,7 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 </pre>
 
 #Addendum
-*[OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
+* [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
 
 <br><br><br><br>
 <div align=center>-- End of User Guide --</div>
