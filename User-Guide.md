@@ -256,11 +256,53 @@ CAG.roundedRectangle({center: [0,0], radius: [w/2, h/2], roundradius: 1, resolut
 
 ### Polygon
 
-(coming soon)
+<pre>
+// openscad like (not yet, coming soon)
+
+var shape1 = CAG.fromPoints([[0,0], [5,0], [3,5], [0,5]]);    // object-oriented
+</pre>
 
 ## 2D Transformations
 
-(coming soon) 
+<pre>
+translate([2,2], circle(1));  // openscad like
+rotate([0,0,90], square());   //     ''
+
+shape = shape.translate([-2, -2]);   // object-oriented
+shape = shape.rotateZ(20);
+shape = shape.scale([0.7, 0.9]);
+</pre>
+
+## 2D Paths
+
+A path is simply a series of points, connected by lines. A path can be open or closed (an additional line is drawn between the first and last point). 2D paths are supported through the CSG.Path2D class. The difference between a 2D Path and a 2D CAG is that a path is a 'thin' line, whereas a CAG is an enclosed area. 
+
+Paths can be contructed either by giving a series of 2D coordinates, or through the CSG.Path2D.arc() function, which creates a circular curved path. Paths can be concatenated, the result is a new path. 
+
+A path can be converted to a CAG in two ways:
+* expandToCAG(pathradius, resolution) traces the path with a circle, in effect making the path's line segments thick.
+* innerToCAG() creates a CAG bounded by the path. The path should be a closed path.
+
+Creating a 3D solid is currently supported by the rectangularExtrude() function. This creates a 3D shape by following the path with a 2D rectangle (upright, perpendicular to the path direction):
+<pre>
+var path = new CSG.Path2D([[10,10], [-10,10]], /* closed = */ false);
+var anotherpath = new CSG.Path2D([[-10,-10]]);
+path = path.concat(anotherpath);
+path = path.appendPoint([10,-10]);
+path = path.close(); // close the path
+
+// of course we could simply have done:
+// var path = new CSG.Path2D([[10,10], [-10,10], [-10,-10], [10,-10]], /* closed = */ true);
+
+// We can make arcs and circles:
+var curvedpath = CSG.Path2D.arc({
+  center: [0,0,0],
+  radius: 10,
+  startangle: 0,
+  endangle: 180,
+  resolution: 16,
+});
+</pre>
 
 ## Extruding / Extrusion
 
@@ -276,7 +318,17 @@ linear_extrude({ height: 10, center: true, twist: 360, slices: 50}, square([1,2]
 Linear extrusion of 2D shape, with optional twist. The 2d shape is placed in in z=0 plane and extruded into direction &lt;offset&gt; (a CSG.Vector3D). The final face is rotated <twistangle> degrees. Rotation is done around the origin of the 2d shape (i.e. x=0, y=0) twiststeps determines the resolution of the twist (should be >= 1), returns a CSG object:
 <pre>
 // object-oriented
-extruded = cag.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
+var c = CAG.circle({radius: 3});
+extruded = c.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
+
+// Extrude the path by following it with a rectangle (upright, perpendicular to the path direction)
+// Returns a CSG solid
+//   width: width of the extrusion, in the z=0 plane
+//   height: height of the extrusion in the z direction
+//   resolution: number of segments per 360 degrees for the curve in a corner
+//   roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+var csg = path.rectangularExtrude(3, 4, 16, true);
+return csg;
 </pre>
 
 ## Expansion & Contraction
