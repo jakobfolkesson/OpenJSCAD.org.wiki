@@ -755,9 +755,8 @@ var transform = CSG.Matrix4x4.rotationX(20).multiply(CSG.Matrix4x4.rotationY(30)
 </pre>
 
 ### Plane
+A 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w, the plane passes through normal.times(w)
 <pre>
-// a 3D plane is represented by a normal vector (should have unit length) and a distance from the origin w 
-// the plane passes through normal.times(w)
 var plane1 = new CSG.Plane(normal, w);         
 // Or we can construct a plane from 3 points:
 var plane2 = CSG.Plane.fromPoints(p1, p2, p3);
@@ -776,9 +775,8 @@ var w = signedDistanceToPoint(point);             // argument is CSG.Vector3D, r
                                                   //    if in front of plane, negative if in back)
 </pre>
 ### Line3D
+A line in 3d space is represented by a point and a direction vector. Direction should be a unit vector. Point can be any point on the line:
 <pre>
-// A line in 3d space is represented by a point and a direction vector.
-// Direction should be a unit vector. Point can be any point on the line:
 var line = new CSG.Line3D(point, direction);      // argumenst are CSG.Vector3D
 // or by giving two points:
 var line = CSG.Line3D.fromPoints(p1, p2);         // argumenst are CSG.Vector3D
@@ -790,11 +788,8 @@ var d = line.distanceToPoint(point);
 </pre>
 
 ### Line2D
+A line in 2d space is represented by a normal vector and a distance w to the origin along the normal vector, or by a point and a direction vector. Direction should be a unit vector. Point can be any point on the line:
 <pre>
-// A line in 2d space is represented by a normal vector and a distance w to the
-// origin along the normal vector
-// A line in 2d space is represented by a point and a direction vector.
-// Direction should be a unit vector. Point can be any point on the line:
 var line = new CSG.Line2D(CSG.Line2D(normal,w));
 // or by giving two points:
 var line = CSG.Line2D.fromPoints(p1, p2);         // argumenst are CSG.Vector2D
