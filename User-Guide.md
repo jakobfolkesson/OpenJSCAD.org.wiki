@@ -9,7 +9,7 @@ Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Gi
 OpenJSCAD is JavaScript-based and heavily object-oriented, and for programmers coming from OpenSCAD there are a few functions which ease the transition to OpenJSCAD.
 
 ## Online vs Offline (Local) 
-
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-01.png" align=right>
 ### Web Browser / GUI (Graphical User Interface)
 **[OpenJSCAD.org](http://openjscad.org)** contains the editor for you, where you can 
 * edit online, and also 
