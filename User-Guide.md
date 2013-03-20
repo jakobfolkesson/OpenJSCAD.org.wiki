@@ -29,7 +29,7 @@ then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as w
 <pre>
 % cd examples
 % openjscad example000.jscad
-% openjscad example000.jscad -otest.stl
+% openjscad example000.jscad -o test.stl
 </pre>
 
 which creates ``example000.stl`` or ``test.stl``. 
