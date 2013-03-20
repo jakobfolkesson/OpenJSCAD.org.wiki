@@ -34,6 +34,13 @@ then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as w
 
 which creates ``example000.stl`` or ``test.stl``. 
 
+Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or .stl:
+<pre>
+% openjscad example001.scad -o example001.jscad
+% openjscad example001.scad -o example001.stl
+% openjscad frog.stl -o frog.jscad
+</pre>
+
 ## Anatomy of a .jscad File
 
 A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
