@@ -39,6 +39,7 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 % openjscad example001.scad -o example001.jscad
 % openjscad example001.scad -o example001.stl
 % openjscad frog.stl -o frog.jscad
+% openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
 </pre>
 
 ## Anatomy of a .jscad File
