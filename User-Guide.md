@@ -8,7 +8,7 @@ Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Gi
 
 OpenJSCAD is JavaScript-based and heavily object-oriented, and for programmers coming from OpenSCAD there are a few functions which ease the transition to OpenJSCAD.
 
-## Online vs Offline (Local) 
+## Online vs Offline (Local) aka "Dual Use"
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-01.png" align=right>
 ### Web Browser / GUI (Graphical User Interface)
 **[OpenJSCAD.org](http://openjscad.org)** contains the editor for you, where you can 
@@ -42,12 +42,12 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 % openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
 </pre>
 
-##Source Support
+##Language / File Format Support
 
-Currently following sources are supported:
+Currently following languages and file-formats are supported:
 * <b>JSCAD</b> (OpenJSCAD.org): this document describes the details of the .jscad, which is essentially JavaScript + CSG and 3D functions and methods to construct solids
 * <b>SCAD</b> (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 90% of the language is supported (excl. include(), rotate_extrude() which are underway to be supported too)
-* <b>STL</b>: [Wikipedia: STL (file format)](http://en.wikipedia.org/wiki/STL_(file_format))
+* <b>STL</b>: [Wikipedia: STL (file format)](http://en.wikipedia.org/wiki/STL_(file_format)
 
 ## Anatomy of a JSCAD (.jscad) File
 
