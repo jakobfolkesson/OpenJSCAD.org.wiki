@@ -42,7 +42,14 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 % openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
 </pre>
 
-## Anatomy of a .jscad File
+##Source Support
+
+Currently following sources are supported:
+* <b>JSCAD</b> (OpenJSCAD.org): this document describes the details of the .jscad, which is essentially JavaScript + CSG and 3D functions and methods to construct solids
+* <b>SCAD</b> (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 90% of the language is supported (excl. include(), rotate_extrude() which are underway to be supported too)
+* <b>STL</b>: [Wikipedia: STL (file format)](http://en.wikipedia.org/wiki/STL_(file_format))
+
+## Anatomy of a JSCAD (.jscad) File
 
 A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
 <pre>
