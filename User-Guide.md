@@ -19,6 +19,8 @@ read on this documentation.
 * edit online, and also 
 * edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
 
+Note: right now Google Chrome and Firefox are supported (requires WebGL), Opera and IE10 might follow.
+
 ### CLI (Command-Line Interface)
 
 Assuming you cloned the depository:
