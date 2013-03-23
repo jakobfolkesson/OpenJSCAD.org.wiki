@@ -6,8 +6,8 @@ Welcome to **OpenJSCAD.org User & Programming Guide**.
 
 Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), which itself was inspired by [OpenSCAD.org](http://openscad.org), and essentially provides a programmers approach with **JavaScript** to develop 3D models, in particular this enhancement is tuned toward creating models for 3D printing.
 
-**OpenJSCAD** is heavily object-oriented, and for programmers coming from **OpenSCAD** 
-* support for OpenSCAD source-code and
+**OpenJSCAD** is heavily object-oriented, and for programmers coming from **OpenSCAD** may welcome
+* support for OpenSCAD source-code (apprx. 95% functions available) and
 * there are a few JavaScript functions which ease the transition to OpenJSCAD as well,
 
 read on this documentation.
