@@ -30,7 +30,9 @@ Assuming you cloned the depository:
 % make install
 </pre>
 
-then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as well, then continue with an example:
+then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as well. 
+
+Note: `openjscad` references NodeJS at /usr/bin/nodejs, on some systems it's /usr/bin/node, edit the first line of `openjscad` accordingly, then continue with an example:
 
 <pre>
 % cd examples
