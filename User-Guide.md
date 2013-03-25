@@ -23,6 +23,11 @@ read on this documentation.
 
 ### CLI (Command-Line Interface)
 
+Prerequisites:
+* install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``)
+
+Note: check how the actual NodeJS executable is named, either `/usr/bin/nodejs` or `/usr/bin/node`. 
+
 Assuming you cloned the depository:
 <pre>
 % git clone git@github.com:Spiritdude/OpenJSCAD.org.git
@@ -30,9 +35,7 @@ Assuming you cloned the depository:
 % make install
 </pre>
 
-then install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``) as well. 
-
-Note: `openjscad` references NodeJS at `/usr/bin/nodejs`, on some systems it's `/usr/bin/node`, edit the first line of `openjscad` accordingly, then continue with an example:
+Note: `openjscad` references NodeJS at `/usr/bin/nodejs` if yours is different, edit the first line of `openjscad` accordingly and `make install` again, then continue with an example:
 
 <pre>
 % cd examples
