@@ -57,13 +57,11 @@ Currently following languages and file-formats are supported:
 * <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (excl. include(), rotate_extrude() which are underway to be supported too)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
 
-When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the language is <b>JSCAD .jscad by default</b>, unless the first line says 
+When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>, unless the first line says, for example:
 <pre>
 //!OpenSCAD
 </pre>
-then the source-code is considered SCAD / OpenSCAD.org.
-
-Further CAD languages support might arrive at a later time.
+then the source-code is considered SCAD / OpenSCAD.org; further CAD languages support might arrive at a later time.
 
 ## Anatomy of a JSCAD (.jscad) File
 
