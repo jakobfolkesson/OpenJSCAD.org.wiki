@@ -27,7 +27,7 @@ read on this documentation.
 Prerequisites:
 * install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``)
 
-Note: check how the actual NodeJS executable is named, either `/usr/bin/nodejs` or `/usr/bin/node`. 
+**Note:** check how the actual NodeJS executable is named, either `/usr/bin/nodejs` or `/usr/bin/node`. 
 
 Assuming you cloned the depository:
 <pre>
