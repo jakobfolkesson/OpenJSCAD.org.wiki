@@ -651,7 +651,8 @@ A float, int or text parameter is created by including the following object in t
 {
   name: 'width',
   type: 'float',                      // or 'text' or 'int'
-  default: 1.23,                      // optional, sets the initial value
+  initial: 1.23,                      // optional, sets the initial value
+                                      // NOTE: parameter "default" is deprecated
   caption: 'Width of the thingy:',    // optional, displayed left of the input field
                                       // if omitted, the 'name' is displayed (i.e. 'width')
 }
@@ -665,8 +666,9 @@ A 'choice' parameter is created using the following object:
   captions: ["Triangle", "Square", "Circle"],  // optional, these values are shown in the listbox
                                                // if omitted, the items in the 'values' array are used
   caption: 'Shape:',                           // optional, displayed left of the input field
-  default: "SQU",                              // optional, default selected value
+  initial: "SQU",                              // optional, default selected value
                                                // if omitted, the first item is selected by default
+                                               // NOTE: parameter "default" is deprecated
 }
 </pre>
 To use the values add an argument to your main() function. This argument will be supplied an object with the user edited parameter values:
@@ -684,10 +686,10 @@ A complete example:
 <pre>
 function getParameterDefinitions() {
   return [
-    { name: 'width', type: 'float', default: 10, caption: "Width of the cube:" },
-    { name: 'height', type: 'float', default: 14, caption: "Height of the cube:" },
-    { name: 'depth', type: 'float', default: 7, caption: "Depth of the cube:" },
-    { name: 'rounded', type: 'choice', caption: 'Round the corners?', values: [0, 1], captions: ["No thanks", "Yes please"], default: 1 },
+    { name: 'width', type: 'float', initial: 10, caption: "Width of the cube:" },
+    { name: 'height', type: 'float', initial: 14, caption: "Height of the cube:" },
+    { name: 'depth', type: 'float', initial: 7, caption: "Depth of the cube:" },
+    { name: 'rounded', type: 'choice', caption: 'Round the corners?', values: [0, 1], captions: ["No thanks", "Yes please"], initial: 1 },
   ];
 }
 
