@@ -12,7 +12,7 @@ Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Gi
 
 read on this documentation.
 
-## Browser & Command-Line Interface aka "Dual Use"
+## Web Browser & Command-Line Interface aka "Dual Use"
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-01.png" align=right>
 
 ### Web Browser (Online)
