@@ -38,7 +38,7 @@ Assuming you cloned the depository:
 
 #### Web Browser (Offline)
 
-Access the local copy of `index.html` with your browser (**Google Chrome** or **Firefox** for now, Opera and IE10 will follow).
+Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or <b>Firefox</b> for now, Opera and IE10 will follow).
 
 #### Command-Line Interface (Offline)
 
