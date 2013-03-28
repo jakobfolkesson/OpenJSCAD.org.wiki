@@ -64,7 +64,7 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 
 Currently following languages and file-formats are supported:
 * <b>JSCAD</b> / .jscad (OpenJSCAD.org): this document describes the details of the .jscad, which is essentially JavaScript + CSG and 3D functions and methods to construct solids
-* <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (excl. include(), rotate_extrude() which are underway to be supported too)
+* <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (excl. include(), which are underway to be supported too)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
 
 When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>, unless the first line says, for example:
@@ -432,6 +432,9 @@ rotate_extrude( translate([4,0,0], circle({r: 1, fn: 30, center: true}) ) );
 
 // more object-oriented
 rotate_extrude({fn:4}, square({size: [1,1], center: true}).translate([4,0,0]) );
+
+rotate_extrude( polygon({points:[[0,0],[2,1],[1,2],[1,3],[3,4],[0,5]]}) );
+rotate_extrude({fn:4}, polygon({points:[[0,0],[2,1],[1,2],[1,3],[3,4],[0,5]]}) );
 </pre>
 
 You essentially extrude any 2D polygon (circle, square or polygon).
