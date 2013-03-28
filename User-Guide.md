@@ -423,23 +423,32 @@ extruded = c.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
 </pre>
 
 ### Rectangular Extrude
-Extrude the path by following it with a rectangle (upright, perpendicular to the path direction), returns a CSG solid
-* width: width of the extrusion, in the z=0 plane
-* height: height of the extrusion in the z direction
-* resolution: number of segments per 360 degrees for the curve in a corner
-* roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+Extrude the path by following it with a rectangle (upright, perpendicular to the path direction), returns a CSG solid.
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/rectangular_extrude.png">
 
+Simplified (openscad like, even though OpenSCAD doesn't provide this) via rectangular_extrude(), where as 
+*w: width (default: 1), 
+*h: height (default: 1), 
+*fn: resolution (default: 8), and 
+*closed: whether path is closed or not (default: true)
+
 <pre>
-var path = new CSG.Path2D([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], /*closed=*/true);
-var csg = path.rectangularExtrude(3, 4, 16, true);
-return csg;
+ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ],  // path is an array of 2d coords
+    {w: 1, h: 3, closed: false});
 </pre>
 
-the same a bit simplified via rectangular_extrude(), where as w (default: 1), h (default: 1), fn (default: 8), and closed (default: true):
+or more low-evel and object-oriented via rectangularExtrude(), with following unnamed variables:
+1. width of the extrusion, in the z=0 plane
+2. height of the extrusion in the z direction
+3. resolution, number of segments per 360 degrees for the curve in a corner
+4. roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
+
 <pre>
-ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], {w: 1, h: 3, closed: false});
+// first creating a 2D path, and then extrude it
+var path = new CSG.Path2D([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], /*closed=*/true);
+var csg = path.rectangularExtrude(3, 4, 16, true);   // w, h, resolution, roundEnds
+return csg;
 </pre>
 
 ### Rotate Extrude
