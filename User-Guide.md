@@ -196,10 +196,10 @@ ir = inner radius (default: 1), or = outer radius (default: 4), ifn = inner reso
 <pre>
 torus();    
 
-torus({ ifn:4 });
-torus({ ifn:4,irot:45 });
-torus({ ifn:4,ofn:4,irot:45 });
-torus({ ifn:4,ofn:5,irot:45 });
+torus({ fni:4 });
+torus({ fni:4,roti:45 });
+torus({ fni:4,fno:4,roti:45 });
+torus({ fni:4,fno:5,roti:45 });
 </pre>
 
 ###Polyhedron
