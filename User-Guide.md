@@ -187,7 +187,15 @@ CSG.roundedCylinder({               // and its rounded version
 whereas fn is the amount of segments to approximate the circular profile of the cylinder (default 32).
 
 ###Torus
-(not yet but coming)
+ir = inner radius (default: 1), or = outer radius (default: 4), ifn = inner resolution (default: 32), ofn = outer resolution (default: 32), irot = inner rotation (default: 0)
+<pre>
+torus();    
+
+torus({ ifn:4 });
+torus({ ifn:4,irot:45 });
+torus({ ifn:4,ofn:4,irot:45 });
+torus({ ifn:4,ofn:5,irot:45 });
+</pre>
 
 ###Polyhedron
 Create a polyhedron with a list of points and a list of triangles. The point list is all the vertexes of the shape, the triangle list is how the points relates to the surfaces of the polyhedron:
