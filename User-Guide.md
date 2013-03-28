@@ -157,6 +157,8 @@ whereas fn is the amount of segments to approximate a sphere (default 32, total 
 
 ###Cylinder
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/cylinder.png">
+
 Cylinders and cones can be created like this:
 <pre>
 cylinder({r: 1, h: 10});            // openscad like
@@ -188,6 +190,9 @@ whereas fn is the amount of segments to approximate the circular profile of the 
 
 ###Torus
 ir = inner radius (default: 1), or = outer radius (default: 4), ifn = inner resolution (default: 32), ofn = outer resolution (default: 32), irot = inner rotation (default: 0)
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/torus.png">
+
 <pre>
 torus();    
 
@@ -199,6 +204,9 @@ torus({ ifn:4,ofn:5,irot:45 });
 
 ###Polyhedron
 Create a polyhedron with a list of points and a list of triangles. The point list is all the vertexes of the shape, the triangle list is how the points relates to the surfaces of the polyhedron:
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/polyhedron.png">
+
 <pre>
 polyhedron({      // openscad-like (e.g. pyramid)
   points: [ [10,10,0],[10,-10,0],[-10,-10,0],[-10,10,0], // the four points at base
