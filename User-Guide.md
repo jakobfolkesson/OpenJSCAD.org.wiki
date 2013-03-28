@@ -421,6 +421,8 @@ Extrude the path by following it with a rectangle (upright, perpendicular to the
 * resolution: number of segments per 360 degrees for the curve in a corner
 * roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/rectangular_extrude.png">
+
 <pre>
 var path = new CSG.Path2D([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], /*closed=*/true);
 var csg = path.rectangularExtrude(3, 4, 16, true);
