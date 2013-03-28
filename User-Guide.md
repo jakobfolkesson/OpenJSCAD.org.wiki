@@ -414,15 +414,22 @@ var c = CAG.circle({radius: 3});
 extruded = c.extrude({offset: [0,0,10], twistangle: 360, twiststeps: 100});
 </pre>
 
+### Rectangular Extrude
 Extrude the path by following it with a rectangle (upright, perpendicular to the path direction), returns a CSG solid
 * width: width of the extrusion, in the z=0 plane
 * height: height of the extrusion in the z direction
-*resolution: number of segments per 360 degrees for the curve in a corner
+* resolution: number of segments per 360 degrees for the curve in a corner
 * roundEnds: if true, the ends of the polygon will be rounded, otherwise they will be flat
 
 <pre>
+var path = new CSG.Path2D([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], /*closed=*/true);
 var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
+</pre>
+
+the same a bit simplified, where as w, h, fn (default: 8), and closed (default: true):
+<pre>
+ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], {w: 1, h: 3, closed: false});
 </pre>
 
 ### Rotate Extrude
