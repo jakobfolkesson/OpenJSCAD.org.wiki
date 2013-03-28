@@ -112,11 +112,9 @@ The parameters are passed in an object; most parameters are optional. 3D vectors
 All rounded solids have a 'fn' or 'resolution' parameter which controls tesselation. If resolution is set to 8, then 8 polygons per 360 degree of revolution are used. Beware that rendering time will increase dramatically when increasing the resolution. For a sphere the number of polygons increases quadratically with the resolution used. If the resolution parameter is omitted, the following two global defaults are used: CSG.defaultResolution2D and CSG.defaultResolution3D. The former is used for 2D curves (circle, cylinder), the latter for 3D curves (sphere, 3D expand). 
 
 ###Cube
-
-Cube or rather boxes can be created like this:
-
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/cube.png">
 
+Cube or rather boxes can be created like this:
 <pre>
 cube();                            // openscad like
 cube(1);
@@ -138,11 +136,9 @@ CSG.roundedCube({                  // rounded cube
 </pre>
 
 ###Sphere
-
-Spheres can be created like this:
-
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/sphere.png">
 
+Spheres can be created like this:
 <pre>
 sphere();                          // openscad like
 sphere(1);
@@ -196,14 +192,14 @@ whereas fn is the amount of segments to approximate the circular profile of the 
 
 ###Torus
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/torus.png">
+
 A torus is defined as such:
 * ri = inner radius (default: 1), 
 * ro = outer radius (default: 4), 
 * fni = inner resolution (default: 16), 
 * fno = outer resolution (default: 32), 
 * roti = inner rotation (default: 0)
-
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/torus.png">
 
 <pre>
 torus();                    // ri = 1, ro = 4;  
