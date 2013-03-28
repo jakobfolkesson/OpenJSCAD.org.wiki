@@ -114,6 +114,9 @@ All rounded solids have a 'fn' or 'resolution' parameter which controls tesselat
 ###Cube
 
 Cube or rather boxes can be created like this:
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/cube.png">
+
 <pre>
 cube();                            // openscad like
 cube(1);
@@ -137,6 +140,7 @@ CSG.roundedCube({                  // rounded cube
 ###Sphere
 
 Spheres can be created like this:
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/sphere.png">
 <pre>
 sphere();                          // openscad like
 sphere(1);
