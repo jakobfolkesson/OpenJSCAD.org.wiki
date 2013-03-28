@@ -195,7 +195,7 @@ ri = inner radius (default: 1), ro = outer radius (default: 4), fni = inner reso
 
 <pre>
 torus();                    // ri = 1, ro = 3;  
-torus({ ri: 2 });
+torus({ ri: 1.5, ro: 3 });
 torus{{ ri: 0.2 });
 
 torus({ fni:4 });           // make inner circle fn = 4 => square
