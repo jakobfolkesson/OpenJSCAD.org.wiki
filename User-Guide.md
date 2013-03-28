@@ -1,4 +1,4 @@
-**NOTE: THIS IS WORK IN PROGRESS 2013/03/28, FOR OPENJSCAD.ORG VERSION 0.011**
+**Note: this is work in progress, covering OpenJSCAD.org Version 0.011 (2013/03/28)**
 
 ## Introduction
 
