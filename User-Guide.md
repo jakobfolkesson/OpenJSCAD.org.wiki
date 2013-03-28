@@ -294,6 +294,7 @@ var cube5 = cube.mirrored(plane);
 </pre>
 
 ###Union
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/union.png">
 <pre>
 union(sphere({r: 1, center:true}),cube({size: 1.5, center:true}));  // openscad like
 </pre>
@@ -303,6 +304,7 @@ sphere({r: 1, center:true}).union(cube({size: 1.5, center:true}));  // object-or
 </pre>
 
 ###Intersection
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/intersection.png">
 <pre>
 intersection(sphere({r: 1, center:true}),cube({size: 1.5, center:true})); // openscad like
 </pre>
@@ -313,6 +315,7 @@ sphere({r: 1, center:true}).intersect(cube({size: 1.5, center:true}));   // obje
 **Note:** intersection() (openscad like) vs intersect() (method, object-oriented)
 
 ###Difference (Substraction)
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/difference.png">
 <pre>
 difference(sphere({r: 1, center:true}),cube({size: 1.5, center:true}));    // openscad like
 </pre>
