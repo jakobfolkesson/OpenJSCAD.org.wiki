@@ -411,6 +411,17 @@ var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
 </pre>
 
+Additional also rotate_extrude() is available:
+<pre>
+// openscad-like
+rotate_extrude( translate([4,0,0], circle({r: 1, fn: 30, center: true}) ) );
+
+// more object-oriented
+rotate_extrude({fn:4}, square({size: [1,1], center: true}).translate([4,0,0]) );
+</pre>
+
+You essentially extrude any 2D polygon (circle, square or polygon).
+
 ## Expansion & Contraction
 Expansion can be seen as the 3D convolution of an object with a sphere. Contraction is the reverse: the area outside the solid is expanded, and this is then subtracted from the solid. 
 
