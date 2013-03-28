@@ -476,9 +476,12 @@ Expansion and contraction are very powerful ways to get an object with nice smoo
 
 Note that these are expensive operations: spheroids are created around every corner and edge in the original object, so the number of polygons quickly increases. Expansion and contraction therefore are only practical for simple non-curved objects. 
 
-expand() and contract() take two parameters: the first is the radius of expansion or contraction; the second parameter is optional and specififies the resolution (number of polygons on spherical surfaces, per 360 degree revolution).
+expand() and contract() take two parameters: the first is the radius of expansion or contraction; the second parameter is optional and specififies the resolution (number of polygons on spherical surfaces, per 360 degree revolution):
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/expand.png">
+
 <pre>
-expand(0.2, 8, difference(cube(2),translate([-0.3,-0.3,-0.3, cube(2))));   // openscad like
+expand(0.2, 8, difference(cube(2),translate([0.3,0.3,0.3], cube(2))));   // openscad like
 
 var cube1 = CSG.cube({radius: 1.0});        // object-oriented
 var cube2 = CSG.cube({radius: 1.0}).translate([-0.3, -0.3, -0.3]);
