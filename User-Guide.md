@@ -194,10 +194,12 @@ ri = inner radius (default: 1), ro = outer radius (default: 4), fni = inner reso
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/torus.png">
 
 <pre>
-torus();    
+torus();                    // ri = 1, ro = 3;  
+torus({ ri: 2 });
+torus{{ ri: 0.2 });
 
-torus({ fni:4 });
-torus({ fni:4,roti:45 });
+torus({ fni:4 });           // make inner circle fn = 4 => square
+torus({ fni:4,roti:45 });   // rotate inner circle, so flat it top/bottom
 torus({ fni:4,fno:4,roti:45 });
 torus({ fni:4,fno:5,roti:45 });
 </pre>
