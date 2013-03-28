@@ -437,8 +437,8 @@ rotate_extrude( translate([4,0,0], circle({r: 1, fn: 30, center: true}) ) );
 // more object-oriented
 rotate_extrude({fn:4}, square({size: [1,1], center: true}).translate([4,0,0]) );
 
-rotate_extrude( polygon({points:[[0,0],[2,1],[1,2],[1,3],[3,4],[0,5]]}) );
-rotate_extrude({fn:4}, polygon({points:[[0,0],[2,1],[1,2],[1,3],[3,4],[0,5]]}) );
+rotate_extrude( polygon({points:[ [0,0],[2,1],[1,2],[1,3],[3,4],[0,5] ]}) );
+rotate_extrude({fn:4}, polygon({points:[ [0,0],[2,1],[1,2],[1,3],[3,4],[0,5] ]}) );
 </pre>
 
 You essentially extrude any 2D polygon (circle, square or polygon).
