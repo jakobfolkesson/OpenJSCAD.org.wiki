@@ -295,30 +295,30 @@ var cube5 = cube.mirrored(plane);
 
 ###Union
 <pre>
-union(sphere(1),cube(0.5));  // openscad like
+union(sphere({r: 1, center:true}),cube({size: 1.5, center:true}));  // openscad like
 </pre>
 multiple objects can be added, also arrays.
 <pre>
-sphere(1).union(cube(0.5));  // object-oriented
+sphere({r: 1, center:true}).union(cube({size: 1.5, center:true}));  // object-oriented
 </pre>
 
 ###Intersection
 <pre>
-intersection(sphere(1),cube(1)); // openscad like
+intersection(sphere({r: 1, center:true}),cube({size: 1.5, center:true})); // openscad like
 </pre>
 multiple objects can be intersected, also arrays.
 <pre>
-sphere(1).intersect(cube(1));   // object-oriented
+sphere({r: 1, center:true}).intersect(cube({size: 1.5, center:true}));   // object-oriented
 </pre>
 **Note:** intersection() (openscad like) vs intersect() (method, object-oriented)
 
 ###Difference (Substraction)
 <pre>
-difference(sphere(1),cube(1));    // openscad like
+difference(sphere({r: 1, center:true}),cube({size: 1.5, center:true}));    // openscad like
 </pre>
 multiple objects can be differentiated (subtracted) from the first element, also arrays.
 <pre>
-sphere(1).subtract(cube(1));      // object-oriented
+sphere({r: 1, center:true}).subtract(cube({size: 1.5, center:true}));      // object-oriented
 </pre>
 **Note:** difference() (openscad like) vs substract() (method, object-oriented)
 
