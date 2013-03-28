@@ -429,7 +429,7 @@ var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
 </pre>
 
-the same a bit simplified, where as w, h, fn (default: 8), and closed (default: true):
+the same a bit simplified via rectangular_extrude(), where as w (default: 1), h (default: 1), fn (default: 8), and closed (default: true):
 <pre>
 ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ], {w: 1, h: 3, closed: false});
 </pre>
