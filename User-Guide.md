@@ -385,6 +385,7 @@ var curvedpath = CSG.Path2D.arc({
 ## Extruding / Extrusion
 
 Extruding 2D shapes into 3D:
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/linear_extrude.png" align=right width=300>
 <pre>
 // openscad like
 linear_extrude({ height: 10 }, square());
