@@ -189,7 +189,7 @@ CSG.roundedCylinder({               // and its rounded version
 whereas fn is the amount of segments to approximate the circular profile of the cylinder (default 32).
 
 ###Torus
-ir = inner radius (default: 1), or = outer radius (default: 4), ifn = inner resolution (default: 32), ofn = outer resolution (default: 32), irot = inner rotation (default: 0)
+ri = inner radius (default: 1), ro = outer radius (default: 4), fni = inner resolution (default: 16), fno = outer resolution (default: 32), roti = inner rotation (default: 0)
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/torus.png">
 
