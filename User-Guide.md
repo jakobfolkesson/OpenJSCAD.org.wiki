@@ -392,7 +392,7 @@ var curvedpath = CSG.Path2D.arc({
 
 ## Extruding / Extrusion
 
-Extruding 2D shapes into 3D:
+Extruding 2D shapes into 3D, given height, twist (degrees), and slices (if twist is made):
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/linear_extrude.png">
 
@@ -400,6 +400,8 @@ Extruding 2D shapes into 3D:
 // openscad like
 linear_extrude({ height: 10 }, square());
 linear_extrude({ height: 10, twist: 90 }, square([1,2]));
+linear_extrude({ height: 10, twist: 360, slices: 50}, circle().translate([1,0,0]) );
+
 linear_extrude({ height: 10, center: true, twist: 360, slices: 50}, translate([2,0,0], square([1,2])) );
 linear_extrude({ height: 10, center: true, twist: 360, slices: 50}, square([1,2]).translate([2,0,0]) );
 </pre>
