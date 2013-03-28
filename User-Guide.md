@@ -392,6 +392,7 @@ var curvedpath = CSG.Path2D.arc({
 
 ## Extruding / Extrusion
 
+### Linear Extrude
 Extruding 2D shapes into 3D, given height, twist (degrees), and slices (if twist is made):
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/linear_extrude.png">
@@ -424,6 +425,7 @@ var csg = path.rectangularExtrude(3, 4, 16, true);
 return csg;
 </pre>
 
+### Rotate Extrude
 Additional also rotate_extrude() is available:
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/rotate_extrude.png">
