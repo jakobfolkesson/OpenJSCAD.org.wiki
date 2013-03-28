@@ -443,10 +443,10 @@ Extrude the path by following it with a rectangle (upright, perpendicular to the
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/rectangular_extrude.png">
 
 Simplified (openscad like, even though OpenSCAD doesn't provide this) via rectangular_extrude(), where as 
-*w: width (default: 1), 
-*h: height (default: 1), 
-*fn: resolution (default: 8), and 
-*closed: whether path is closed or not (default: true)
+* w: width (default: 1), 
+* h: height (default: 1), 
+* fn: resolution (default: 8), and 
+* closed: whether path is closed or not (default: true)
 
 <pre>
 ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ],  // path is an array of 2d coords
