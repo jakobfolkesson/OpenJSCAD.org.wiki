@@ -213,7 +213,7 @@ torus({ fni:4,fno:5,roti:45 });
 </pre>
 
 ###Polyhedron
-Create a polyhedron with a list of points and a list of triangles. The point list is all the vertexes of the shape, the triangle list is how the points relates to the surfaces of the polyhedron:
+Create a polyhedron with a list of points and a list of triangles or polygons. The point list is all the vertexes of the shape, the triangle list is how the points relates to the surfaces of the polyhedron:
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/polyhedron.png">
 
@@ -225,6 +225,8 @@ polyhedron({      // openscad-like (e.g. pyramid)
                [1,0,3],[2,1,3] ]                         // two triangles for square base
 });
 </pre>
+Additionally you can also define `polygons: [ [0,1,4,5,], [..] ]` too, not just `triangles:`.
+
 You can also create a polyhedron at a more low-level and object-oriented:
 <pre>
 var polygons = [];
