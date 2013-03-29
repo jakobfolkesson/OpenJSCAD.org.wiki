@@ -250,6 +250,8 @@ scale([1,2,3],obj);    //      ''
 obj.scale([1,2,3]);    // object-oriented
 </pre>
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/scale.png">
+
 ###Rotate
 <pre>
 rotate([90,15,30],obj);       // openscad like
@@ -259,6 +261,8 @@ obj.rotateX(90);              // object-oriented
 obj.rotateY(45);
 obj.rotateZ(30);
 </pre>
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/rotate.png">
 
 ###Translate
 <pre>
