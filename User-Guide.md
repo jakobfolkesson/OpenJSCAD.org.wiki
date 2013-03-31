@@ -16,10 +16,12 @@ read on this documentation.
 
 ### Web Browser (Online, Local & Offline)
 
+**[OpenJSCAD.org](http://openjscad.org)** contains the editor (Graphical User Interface) for you:
+
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-01.png" width=400>
 
-**[OpenJSCAD.org](http://openjscad.org)** contains the editor (Graphical User Interface) for you, where you can 
-* edit online, and also 
+where you can 
+* edit online using the built-in editor, and also 
 * edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-05-illu.png" width=400>
