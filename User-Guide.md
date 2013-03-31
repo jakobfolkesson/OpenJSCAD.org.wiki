@@ -102,24 +102,6 @@ function main() {
 </pre>
 as all CSG creations, like 3D primitives, have to occur within functions which are called eventually through ``main()``.
 
-##OpenSCAD Import
-
-A basic OpenSCAD translator & importer is included in OpenJSCAD, following features aren't working yet:
-* DXF import and manipulation (e.g. import_dxf, dxf-cross, dxf_dim functions).
-* STL import (Note: OpenJSCAD supports STL import)
-* rotate_extrude() (Note: OpenJSCAD supports rotate_extrude())
-* minkowski() and hull() transformations.
-* $fa, $fs global variables.
-* Modifier characters: #, !, %).
-
-You can edit OpenSCAD source in the built-in editor, just make sure the first line says:
-<pre>
-//!OpenSCAD
-</pre>
-then the source-code is considered OpenSCAD syntax.
-
-Further CAD languages support might arrive at a later time.
-
 ## 3D Primitives
 
 The parameters are passed in an object; most parameters are optional. 3D vectors can be passed in an array. If a scalar is passed for a parameter which expects a 3D vector, it is used for the x, y and z value. In other words: radius: 1 will give radius: [1,1,1]. 
@@ -684,6 +666,24 @@ sign(a);                  // -1, 0 or 1
 sqrt(a);
 round(a);
 </pre>
+
+##Direct OpenSCAD (.scad) Import
+
+An OpenSCAD (.scad) translator & importer is included in OpenJSCAD, following features aren't working yet:
+* DXF import and manipulation (e.g. import_dxf, dxf-cross, dxf_dim functions).
+* STL import (Note: OpenJSCAD supports STL import)
+* rotate_extrude() (Note: OpenJSCAD supports rotate_extrude())
+* minkowski() and hull() transformations.
+* $fa, $fs global variables.
+* Modifier characters: #, !, %).
+
+You can edit OpenSCAD source in the built-in editor, just make sure the first line says:
+<pre>
+//!OpenSCAD
+</pre>
+then the source-code is considered OpenSCAD syntax.
+
+Further CAD languages support might arrive at a later time.
 
 ## Converting OpenSCAD (.scad) to OpenJSCAD (.jscad)
 
