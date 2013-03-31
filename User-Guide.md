@@ -65,7 +65,7 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 
 Currently following languages and file-formats are supported:
 * <b>JSCAD</b> / .jscad (OpenJSCAD.org): this document describes the details of the .jscad, which is essentially JavaScript + CSG and 3D functions and methods to construct solids
-* <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (see <a href="#direct-openscad-scad-import">OpenSCAD Import Section</a>)
+* <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (see <a href="https://github.com/Spiritdude/OpenJSCAD.org/wiki/User-Guide#direct-openscad-scad-import">OpenSCAD Import Section</a>)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
 
 When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
