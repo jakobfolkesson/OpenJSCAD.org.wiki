@@ -41,7 +41,7 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 #### Command-Line Interface (Offline)
 
-Note: `openjscad` references NodeJS at `/usr/bin/nodejs` if yours is different, edit the first line of `openjscad` accordingly and `make install` again, then continue with an example:
+**Note**: `openjscad` references NodeJS at `/usr/bin/nodejs` if yours is different, edit the first line of `openjscad` accordingly and `make install` again, then continue with an example:
 
 <pre>
 % cd examples
