@@ -14,7 +14,7 @@ read on this documentation.
 ## Web Browser & Command-Line Interface aka "Dual Use"
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-01.png" align=right>
 
-### Web Browser (Online)
+### Web Browser (Online, Local & Offline)
 **[OpenJSCAD.org](http://openjscad.org)** contains the editor (Graphical User Interface) for you, where you can 
 * edit online, and also 
 * edit off-line via your favorite editor (just drag & drop the .jscad file into the area indicated in the browser, and make sure Auto Reload [x] is selected).
@@ -23,7 +23,7 @@ read on this documentation.
 
 **Note:** right now **Google Chrome** and **Firefox** are supported (requires WebGL), Opera and IE10 might follow.
 
-### Local Installation
+### Local Installation (Offline)
 
 Prerequisites:
 * install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``)
