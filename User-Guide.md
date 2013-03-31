@@ -68,11 +68,7 @@ Currently following languages and file-formats are supported:
 * <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (excl. include(), which are underway to be supported too)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
 
-When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>, unless the first line says, for example:
-<pre>
-//!OpenSCAD
-</pre>
-then the source-code is considered SCAD / OpenSCAD.org; further CAD languages support might arrive at a later time.
+When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
 
 ## Anatomy of a JSCAD (.jscad) File
 
@@ -105,6 +101,24 @@ function main() {
 }
 </pre>
 as all CSG creations, like 3D primitives, have to occur within functions which are called eventually through ``main()``.
+
+##OpenSCAD Import
+
+A basic OpenSCAD translator & importer is included in OpenJSCAD, following features aren't working yet:
+* DXF import and manipulation (e.g. import_dxf, dxf-cross, dxf_dim functions).
+* STL import (Note: OpenJSCAD supports STL import)
+* rotate_extrude() (Note: OpenJSCAD supports rotate_extrude())
+* minkowski() and hull() transformations.
+* $fa, $fs global variables.
+* Modifier characters: #, !, %).
+
+You can edit OpenSCAD source in the built-in editor, just make sure the first line says:
+<pre>
+//!OpenSCAD
+</pre>
+then the source-code is considered OpenSCAD syntax.
+
+Further CAD languages support might arrive at a later time.
 
 ## 3D Primitives
 
