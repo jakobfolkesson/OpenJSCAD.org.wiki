@@ -730,7 +730,7 @@ Essentially whenever named arguments in .scad appear func(a=1), translate it int
 
 It is possible to make certain parameters editable in the browser. This allows users not familiar with JavaScript to create customized STL files. 
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-04-illu.png" width=600>
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-03-illu.png" width=600>
 
 To do so, add a function getParameterDefinitions() to your .jscad source. This function should return an array with parameter definitions. Currently 4 parameters types are supported: float, int, text and choice. The user edited values of the parameters will be supplied as an object parameter to the main() function of your .jscad file. 
 
