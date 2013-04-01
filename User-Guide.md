@@ -984,7 +984,7 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 include("lib.jscad");
 
 function main() {
-   return someComplexStructure();
+   return someComplexStructure(2);
 }
 </pre>
 and
