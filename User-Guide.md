@@ -1,4 +1,4 @@
-**Note: this is work in progress, covering OpenJSCAD.org Version 0.012 (2013/03/31)**
+**Note: this is work in progress, covering OpenJSCAD.org Version 0.013 (2013/04/01)**
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -974,6 +974,34 @@ var x = line.xAtY(y);                             // returns the x coordinate of
 var d = absDistanceToPoint(point);                // returns the absolute distance between a point and the line
 var p = line.closestPoint(point);                 // projection of point onto the line
 var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
+</pre>
+
+#Including Files
+
+include() allows to include other JSCAD files, e.g. 
+main.jscad:
+<pre>
+include("lib.js");
+
+function main() {
+   return someComplexStructure();
+}
+</pre>
+
+and lib.js:
+<pre>
+// lib.js
+
+var a = 1;    // local variable
+n = 1;        // global variable (also seen in main.jscad)
+
+function a(n) {    // function only used within lib.js
+   return n*2;  
+}
+
+someComplexStructure = function b(n) {   // b() is the internal function known within lib.js
+   return sphere(a(n));                  // someComplexStructure -> lib.js:b(n), can be used as
+}                                        // someComplexStructure(n) from outside of lib.js, e.g. main.jscad
 </pre>
 
 #Addendum
