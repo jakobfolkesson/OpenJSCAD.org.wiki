@@ -978,7 +978,8 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 
 #Including Files
 
-include() allows to include other JSCAD files, e.g. 
+**include()** allows to include other JSCAD files (also recursively), e.g. 
+
 main.jscad:
 <pre>
 include("lib.js");
@@ -1003,6 +1004,12 @@ someComplexStructure = function b(n) {   // b() is the internal function known w
    return sphere(a(n));                  // someComplexStructure -> lib.js:b(n), can be used as
 }                                        // someComplexStructure(n) from outside of lib.js, e.g. main.jscad
 </pre>
+
+**include()** support:
+* [x] web-online remote (e.g. http://openjscad.org/) 
+* [x] web-online local (e.g. http://localhost/OpenJSCAD/)
+* [ ] web-offline local (e.g. file://..../OpenJSCAD/index.html)
+* [x] command-line interface (cli)
 
 #Addendum
 * [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
