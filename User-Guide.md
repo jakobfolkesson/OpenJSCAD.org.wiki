@@ -680,7 +680,7 @@ An OpenSCAD (.scad) translator & importer is included in OpenJSCAD, following fe
 * rotate_extrude() (Note: OpenJSCAD supports rotate_extrude())
 * minkowski() and hull() transformations.
 * $fa, $fs global variables.
-* Modifier characters: #, !, %).
+* Modifier characters: #, !, %
 
 You can edit OpenSCAD source in the built-in editor, just make sure the first line says:
 <pre>
@@ -692,6 +692,7 @@ Further CAD languages support might arrive at a later time.
 
 ## Converting OpenSCAD (.scad) to OpenJSCAD (.jscad)
 
+In order to translate your .scad into native .jscad code, consider this comparison:
 <table><tr><td width=50% valign=top>
 <b>OpenSCAD (.scad)</b>
 <pre>
