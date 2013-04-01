@@ -981,6 +981,7 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 **include()** allows to include other JSCAD files (also recursively), e.g. 
 <pre>
 // main.jscad
+
 include("lib.jscad");
 
 function main() {
