@@ -982,29 +982,26 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 <pre>
 // main.jscad
 
-include("lib.jscad");
+include("myLib.jscad");
 
 function main() {
-   return someComplexStructure(2);
+   return myLib.b(2);
 }
 </pre>
 and
 <pre>
-// lib.jscad
+// myLib.jscad
 
-var a = 1;    // local variable
-n = 1;        // global variable (also seen in main.jscad)
-
-function a(n) {    // function only used within lib.js
+myLib = function() {};
+myLib.a = function(n) {                      
    return n*2;  
 }
-
-someComplexStructure = function b(n) {   // b() is the internal function known within lib.js
-   return sphere(a(n));                  // someComplexStructure -> lib.js:b(n), can be used as
-}                                        // someComplexStructure(n) from outside of lib.js, e.g. main.jscad
+myLib.b = function(n) {  
+   return sphere(myLib.a(n));  
+}
 </pre>
 
-See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/examples/example050">Example 50: Platonics</a> with a recursive use of include().
+See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/examples/example050">Example 50: Platonics</a> with a recursive use of include(); yet, it's a rather bad example of not localize the function names. A clear writing style-guide will follow how an OpenJSCAD library should look like.
 
 ##Support of include()
 
