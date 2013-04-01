@@ -1003,7 +1003,11 @@ someComplexStructure = function b(n) {   // b() is the internal function known w
 }                                        // someComplexStructure(n) from outside of lib.js, e.g. main.jscad
 </pre>
 
-**include()** support:
+See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/examples/example050">Example 50: Platonics</a> with a recursive use of include().
+
+##Support of include()
+
+**include()** is supported right now:
 * [x] web-online remote (e.g. http://openjscad.org/) 
 * [x] web-online local (e.g. http://localhost/OpenJSCAD/)
 * [ ] web-offline local (e.g. file://..../OpenJSCAD/index.html)
