@@ -1017,6 +1017,7 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 * [x] command-line interface (cli), given they are locally available in the filesystem
 
 Example of a setup with drag & dropped files:
+
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
 
 ##File Layout of JSCAD Files
