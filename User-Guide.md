@@ -1008,8 +1008,6 @@ myLib.b = function(n) {
 
 See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/examples/example050">Example 50: Platonics</a> with a recursive use of include(); yet, it's a rather bad example of not localize the function names. A clear writing style-guide will follow how an OpenJSCAD library should look like.
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
-
 ##Support of include()
 
 **include()** is supported right now:
@@ -1017,6 +1015,9 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 * [x] web-online local (e.g. http://localhost/OpenJSCAD/), given you drag'n'dropped the files, or they are available on the local web-server
 * [x] web-offline local (e.g. file://..../OpenJSCAD/index.html), given you drag'n'dropped the files
 * [x] command-line interface (cli), given they are locally available in the filesystem
+
+Example of a setup with drag & dropped files:
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
 
 ##File Layout of JSCAD Files
 Assuming you want to create a larger OpenJSCAD project, you might use **include()** to split up the functionality:
