@@ -1021,7 +1021,7 @@ ProjectName/
    optimizer.jscad     #             ''     include("optimizer.jscad") in main.jscad or also in addon.jscad                   
 </pre>
 
-Note: **main.jscad** will be the default file which will be executed.
+**Note:** **main.jscad** will be the default file which will be executed, and has to contain "function main()" declaration.
 
 ##Developing with Multiple JSCAD Files
 
