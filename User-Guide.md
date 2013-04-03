@@ -1015,17 +1015,19 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 Assuming you want to create a large project, you might use **include()** to split up the functionality:
 <pre>
 ProjectName/
-   main.jscad          # this one contains the function main(); this file will be executed
+   main.jscad          # this one contains the function main(); this file will be <b>executed</b>
    addon.jscad         # this file could be include("addon.jscad") in main.jscad
    optimizer.jscad     #             ''     include("optimizer.jscad") in main.jscad or also in addon.jscad                   
 </pre>
+
+Note: **main.jscad** will be the default file which will be executed.
 
 ##Developing with Multiple JSCAD Files
 
 Depending on your browser and your local setup, following applies:
 
 **Chrome (Version 26+)**:
-* Online (http://...): drag'n'drop entire folder, e.g. ProjectName to the drag'n'drop zone
+* Online (http://...): drag'n'drop entire folder, e.g. ProjectName/ to the drag'n'drop zone
 * Offline (file://...): drag'n'drop all jscad files (but not folder) to the drag'n'n'drop zone
 
 **Firefox (Version 19+)**: drag'n'drop all jscad files of the project to the drag'n'drop zone
