@@ -1011,9 +1011,6 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 * [x] web-offline local (e.g. file://..../OpenJSCAD/index.html)
 * [x] command-line interface (cli)
 
-#Addendum
-* [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
-
 ##File Layout of JSCAD Files
 <pre>
 ProjectName/
@@ -1030,6 +1027,9 @@ ProjectName/
 **Opera**: not yet working (WebGL support not yet available)
 
 **InternetExplorer 10**: not yet working (WebGL support not yet available)
+
+#Addendum
+* [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
 
 
 <br><br><br><br>
