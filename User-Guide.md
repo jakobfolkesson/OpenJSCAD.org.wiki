@@ -1008,6 +1008,8 @@ myLib.b = function(n) {
 
 See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/examples/example050">Example 50: Platonics</a> with a recursive use of include(); yet, it's a rather bad example of not localize the function names. A clear writing style-guide will follow how an OpenJSCAD library should look like.
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
+
 ##Support of include()
 
 **include()** is supported right now:
