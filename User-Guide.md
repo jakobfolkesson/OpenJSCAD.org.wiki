@@ -1013,12 +1013,13 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 * [x] command-line interface (cli), given they are locally available in the filesystem
 
 ##File Layout of JSCAD Files
-Assuming you want to create a large project, you might use **include()** to split up the functionality:
+Assuming you want to create a larger OpenJSCAD project, you might use **include()** to split up the functionality:
 <pre>
 ProjectName/
-   main.jscad          # this one contains the function main(); this file will be <b>executed</b>
+   main.jscad          # this one contains the "function main()", this file will be <b>executed</b>
    addon.jscad         # this file could be include("addon.jscad") in main.jscad
-   optimizer.jscad     #             ''     include("optimizer.jscad") in main.jscad or also in addon.jscad                   
+   optimizer.jscad     #             ''     include("optimizer.jscad") in main.jscad or also in addon.jscad 
+   Makefile            # possible Makefile to do the same for on CLI                  
 </pre>
 
 **Note:** **main.jscad** will be the default file which will be executed, and has to contain "function main()" declaration.
