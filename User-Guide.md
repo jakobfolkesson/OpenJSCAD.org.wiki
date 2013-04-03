@@ -25,9 +25,9 @@ where you can
 * edit online using the built-in editor, and also 
 * edit off-line via your favorite editor (just drag & drop the .jscad file(s) (Chrome & Firefox) or folder (Chrome only) into the area indicated in the browser, and make sure Auto Reload [x] is selected).
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-05-illu.png" width=400>
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-05-illu.png" width=600>
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=400>
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
 
 **Note:** right now **Google Chrome** and **Firefox** are supported (requires WebGL), Opera and IE10 might follow.
 
