@@ -1008,11 +1008,29 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 **include()** is supported right now:
 * [x] web-online remote (e.g. http://openjscad.org/) 
 * [x] web-online local (e.g. http://localhost/OpenJSCAD/)
-* [ ] web-offline local (e.g. file://..../OpenJSCAD/index.html)
+* [x] web-offline local (e.g. file://..../OpenJSCAD/index.html)
 * [x] command-line interface (cli)
 
 #Addendum
 * [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
+
+##File Layout of JSCAD Files
+<pre>
+ProjectName/
+   main.jscad          # this one contains the function main(); this file will be executed
+   addon.jscad         # this file could be include("addon.jscad") in main.jscad
+</pre>
+
+**Chrome (Version 26+) **:
+* Online (http://...): drag'n'drop entire folder, e.g. ProjectName to the drag'n'drop zone
+* Offline (file://...): drag'n'drop all jscad files (but not folder) to the drag'n'n'drop zone
+
+**Firefox (Version 19+)**: drag'n'drop all jscad files of the project to the drag'n'drop zone
+
+**Opera**: not yet working (WebGL support not yet available)
+
+**InternetExplorer 10**: not yet working (WebGL support not yet available)
+
 
 <br><br><br><br>
 <div align=center>-- End of User Guide --</div>
