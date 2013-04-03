@@ -1,4 +1,4 @@
-**Note: this is work in progress, covering OpenJSCAD.org Version 0.013 (2013/04/01)**
+**Note: this is work in progress, covering OpenJSCAD.org Version 0.014 (2013/04/03)**
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -1009,7 +1009,7 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 * [x] web-online remote (e.g. http://openjscad.org/), given you drag'n'dropped the files, or they are available on the web-server (e.g. the examples)
 * [x] web-online local (e.g. http://localhost/OpenJSCAD/), given you drag'n'dropped the files, or they are available on the local web-server
 * [x] web-offline local (e.g. file://..../OpenJSCAD/index.html), given you drag'n'dropped the files
-* [x] command-line interface (cli), given they are locally in the expection location reachable
+* [x] command-line interface (cli), given they are locally available in the filesystem
 
 ##File Layout of JSCAD Files
 Assuming you want to create a large project, you might use **include()** to split up the functionality:
