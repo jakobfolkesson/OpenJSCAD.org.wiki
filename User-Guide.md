@@ -1006,19 +1006,25 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 ##Support of include()
 
 **include()** is supported right now:
-* [x] web-online remote (e.g. http://openjscad.org/) 
-* [x] web-online local (e.g. http://localhost/OpenJSCAD/)
-* [x] web-offline local (e.g. file://..../OpenJSCAD/index.html)
-* [x] command-line interface (cli)
+* [x] web-online remote (e.g. http://openjscad.org/), given you drag'n'dropped the files, or they are available on the web-server (e.g. the examples)
+* [x] web-online local (e.g. http://localhost/OpenJSCAD/), given you drag'n'dropped the files, or they are available on the local web-server
+* [x] web-offline local (e.g. file://..../OpenJSCAD/index.html), given you drag'n'dropped the files
+* [x] command-line interface (cli), given they are locally in the expection location reachable
 
 ##File Layout of JSCAD Files
+Assuming you want to create a large project, you might use **include()** to split up the functionality:
 <pre>
 ProjectName/
    main.jscad          # this one contains the function main(); this file will be executed
    addon.jscad         # this file could be include("addon.jscad") in main.jscad
+   optimizer.jscad     #             ''     include("optimizer.jscad") in main.jscad or also in addon.jscad                   
 </pre>
 
-**Chrome (Version 26+) **:
+##Developing with Multiple JSCAD Files
+
+Depending on your browser and your local setup, following applies:
+
+**Chrome (Version 26+)**:
 * Online (http://...): drag'n'drop entire folder, e.g. ProjectName to the drag'n'drop zone
 * Offline (file://...): drag'n'drop all jscad files (but not folder) to the drag'n'n'drop zone
 
