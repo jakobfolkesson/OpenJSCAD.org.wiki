@@ -27,6 +27,8 @@ where you can
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-05-illu.png" width=400>
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=400>
+
 **Note:** right now **Google Chrome** and **Firefox** are supported (requires WebGL), Opera and IE10 might follow.
 
 ### Local Installation (Offline)
