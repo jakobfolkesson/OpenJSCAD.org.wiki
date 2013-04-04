@@ -1041,8 +1041,8 @@ ProjectName/
 Depending on your browser and your local setup, following applies:
 
 * **Chrome (Version 26+)**:
-** Online (http://...): drag & drop entire folder, e.g. ProjectName/ to the drag & drop zone
-** Offline (file://...): drag & drop all jscad files (but not folder) to the drag & drop zone
+ * Online (http://...): drag & drop entire folder, e.g. ProjectName/ to the drag & drop zone
+ * Offline (file://...): drag & drop all jscad files (but not folder) to the drag & drop zone
 * **Firefox (Version 19+)**: drag & drop all jscad files of the project to the drag & drop zone
 * **Opera**: not yet working (WebGL support not yet available)
 * **IE10**: not yet working (WebGL support not yet available)
