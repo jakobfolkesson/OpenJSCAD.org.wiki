@@ -78,7 +78,7 @@ Currently following languages and file-formats are supported:
 * <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (see <a href="https://github.com/Spiritdude/OpenJSCAD.org/wiki/User-Guide#direct-openscad-scad-import">OpenSCAD Import Section</a>)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
 
-When you drag'n'drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
+When you drag & drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
 
 ## Anatomy of a JSCAD (.jscad) File
 
@@ -1011,9 +1011,9 @@ See also <a href="https://github.com/Spiritdude/OpenJSCAD.org/tree/master/exampl
 ##Support of include()
 
 **include()** is supported
-* **web-online remote** (e.g. http://openjscad.org/): given you drag'n'dropped the files, or they are available on the web-server (e.g. the examples)
+* **web-online remote** (e.g. http://openjscad.org/): given you drag & dropped the files, or they are available on the web-server (e.g. the examples)
 * **web-online local** (e.g. http://localhost/OpenJSCAD/): given you drag & dropped the files, or they are available on the local web-server
-* **web-offline local** (e.g. file://..../OpenJSCAD/index.html): given you drag'n'dropped the files
+* **web-offline local** (e.g. file://..../OpenJSCAD/index.html): given you drag & dropped the files
 * **command-line interface** (CLI): given they are locally available in the filesystem
 
 Example of a setup with drag & dropped files:
@@ -1036,15 +1036,12 @@ ProjectName/
 
 Depending on your browser and your local setup, following applies:
 
-**Chrome (Version 26+)**:
-* Online (http://...): drag'n'drop entire folder, e.g. ProjectName/ to the drag'n'drop zone
-* Offline (file://...): drag'n'drop all jscad files (but not folder) to the drag'n'n'drop zone
-
-**Firefox (Version 19+)**: drag'n'drop all jscad files of the project to the drag'n'drop zone
-
-**Opera**: not yet working (WebGL support not yet available)
-
-**InternetExplorer 10**: not yet working (WebGL support not yet available)
+* **Chrome (Version 26+)**:
+** Online (http://...): drag & drop entire folder, e.g. ProjectName/ to the drag & drop zone
+** Offline (file://...): drag & drop all jscad files (but not folder) to the drag & drop zone
+* **Firefox (Version 19+)**: drag & drop all jscad files of the project to the drag & drop zone
+* **Opera**: not yet working (WebGL support not yet available)
+* **IE10**: not yet working (WebGL support not yet available)
 
 #Addendum
 * [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
