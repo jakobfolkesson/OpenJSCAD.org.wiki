@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.014 (2013/04/03) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.015 (2013/04/05) - Note: This Is Work In Progress**
 
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
