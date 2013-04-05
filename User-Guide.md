@@ -34,9 +34,9 @@ where you can
 ### Local Installation (Offline)
 
 Prerequisites:
-* install [NodeJS](http://nodejs.org/) (e.g. ``apt-get install nodejs``), <b>be aware NodeJS > 0.8.1</b> (Ubuntu 12.04 installs NodeJS 0.6.1).
+* install **[NodeJS](http://nodejs.org/)** (e.g. ``apt-get install nodejs``), <b>be aware NodeJS > 0.8.1</b> (Ubuntu 12.04 installs NodeJS 0.6.1).
 
-**Note:** check how the actual NodeJS executable is named, either `/usr/bin/nodejs` or `/usr/bin/node` and edit `openjscad` first line accordingly.
+**Note:** check how the actual NodeJS executable is named, either `/usr/local/bin/node` (default) or `/usr/bin/nodejs` and edit `openjscad` first line accordingly.
 
 Assuming you cloned the depository:
 <pre>
