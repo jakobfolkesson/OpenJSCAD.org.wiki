@@ -69,6 +69,7 @@ Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or 
 % openjscad example001.scad -o example001.stl
 % openjscad frog.stl -o frog.jscad
 % openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
+% openjscad example001.jscad -o example001.amf
 </pre>
 
 ##Language / File Format Support
@@ -77,8 +78,9 @@ Currently following languages and file-formats are supported:
 * <b>JSCAD</b> / .jscad (OpenJSCAD.org): this document describes the details of the .jscad, which is essentially JavaScript + CSG and 3D functions and methods to construct solids
 * <b>SCAD</b> / .scad (OpenSCAD.org): [OpenSCAD User Manual](http://en.wikibooks.org/wiki/OpenSCAD_User_Manual) describes the .scad syntax, apprx. 95% of the language is supported (see <a href="https://github.com/Spiritdude/OpenJSCAD.org/wiki/User-Guide#direct-openscad-scad-import">OpenSCAD Import Section</a>)
 * <b>STL</b> / .stl: <a href="http://en.wikipedia.org/wiki/STL_(file_format)">Wikipedia: STL (file format)</a>
+* <b>AMF</b> / .amf <a href="http://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format">Additive Manufacturing File Format</a> (very experimental)
 
-When you drag & drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
+When you drag & drop files, the language or file-format is set according the file-extension (.jscad, .scad, .stl, .amf). When you start to edit direct in the Web GUI (browser), the default language is <b>JSCAD .jscad</b>.
 
 ## Anatomy of a JSCAD (.jscad) File
 
