@@ -63,7 +63,7 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 which creates ``example000.stl`` or ``test.stl``. 
 
-Additional you can import OpenSCAD (.scad) and .stl files, and create .jscad or .stl:
+Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and create .jscad, .stl or .amf:
 <pre>
 % openjscad example001.scad -o example001.jscad
 % openjscad example001.scad -o example001.stl
