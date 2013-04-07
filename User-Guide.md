@@ -503,8 +503,7 @@ You essentially extrude any 2D polygon (circle, square or polygon).
 
 solidFromSlices() defined from CSG.Polygon instance and static method CSG.fromSlices, both methods generates a solid from provided options.
 
-@parameter {Object} options It provide slices to generate a solid. Each slice is a convex polygon in 3D space. The necessity of the convex limit is being evaluated. For proper result slices must be similar oriented - an angle between their normals should be less 180 degrees.
-
+* @parameter {Object} options It provide slices to generate a solid. Each slice is a convex polygon in 3D space. The necessity of the convex limit is being evaluated. For proper result slices must be similar oriented - an angle between their normals should be less 180 degrees.
 * numslices {Number} - number of slices to be generated. Must be 2 or more. The first and the last slices are used as bottom and top facets.
 * callback {Function} - A function(t, sliceN) generating slices. It receives 2 parameters: t - [0..1], where 0 - corresponds the bottom facet and 1 - to the top. sliceN - [0..numslices-1] the current slice number. The callback is called in context of the CSG.Polygon. Thus slices can be generated from the initial polygon by transforming it. Look at "<a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/slices/tor.jscad">Tor</a>" example.
 * loop {Boolean} - If true the bottom and the top are not generated and a solid becomes a loop. Look at "Multi-color Tor" example.
@@ -521,16 +520,6 @@ var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).
       }
    });
 </pre>
-solidFromSlices defined for CSG.Polygon instance and static method CSG.fromSlices.
-Both methods generates a solid from provided options.
-
-@parameter {Object} options It provide slices to generate a solid. Each slice is a convex polygon in 3D space. The necessity of the convex limit is being evaluated. For proper result slices must be similar oriented - an angle between their normals should be less 180 degrees.
-   - numslices {Number} - number of slices to be generated. Must be 2 or more. The first and the last slices are used as bottom and top facets.
-
-   - callback {Function} - A function(t, sliceN) generating slices. It receives 2 parameters: t - [0..1], where 0 - corresponds the bottom facet and 1 - to the top. sliceN - [0..numslices-1] the current slice number. The callback is called in context of the CSG.Polygon.
-Thus slices can be generated from the initial polygon by transforming it. Look at "Multi-color Tor" example.
-
-   - loop {Boolean} - If true the bottom and the top are not generated and a solid becomes a loop. Look at "Multi-color Tor" example.
 
 ## Expansion & Contraction
 Expansion can be seen as the 3D convolution of an object with a sphere. Contraction is the reverse: the area outside the solid is expanded, and this is then subtracted from the solid. 
