@@ -510,7 +510,7 @@ var csg = new CSG.Polygon.createFromPoints([ [0,1], ... ]).
       callback: function(t,slice) {
          // t: 0..1
          // slice: 0 .. (numslices-1)
-         return this.rotate(...).setColor(..);
+         return this.translate|rotate(...).setColor(..);
       }
    });
 </pre>
