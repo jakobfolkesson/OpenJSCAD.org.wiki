@@ -501,6 +501,8 @@ You essentially extrude any 2D polygon (circle, square or polygon).
 
 ## Solid from Slices
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/from_slices.png">
+
 solidFromSlices() defined from CSG.Polygon instance and static method CSG.fromSlices, both methods generates a solid from provided options.
 
 * @parameter {Object} options It provide slices to generate a solid. Each slice is a convex polygon in 3D space. The necessity of the convex limit is being evaluated. For proper result slices must be similar oriented - an angle between their normals should be less 180 degrees.
