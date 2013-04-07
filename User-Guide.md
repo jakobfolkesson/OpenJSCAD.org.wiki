@@ -715,6 +715,10 @@ whereas
 
 E.g. to create a rainbow, t = 0..1 and .setColor(hsl2rgb(t,1,0.5))
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/multicolor.png">
+
+See <a href="http://openjscad.org/#examples/slices/tor.jscad">Tor (multi-color)</a> example direct.
+
 ### Echo
 <pre>
 a = 1, b = 2;
