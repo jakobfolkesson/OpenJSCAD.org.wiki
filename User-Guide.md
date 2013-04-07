@@ -668,6 +668,19 @@ color([1,0.5,0.3],sphere(1),cube(2));
 sphere(1).setColor(1,0.5,0.3);    // object-oriented
 </pre>
 
+and follow functions help:
+<pre>
+var hsl = rgb2hsl(r,g,b); // or rgb2hsl([r,g,b]);
+var rgb = hsl2rgb(h,s,l); // or hsl2rgb([h,s,l]);
+var hsv = rgb2hsv(r,g,b); // or rgb2hsv([r,g,b]);
+var rgb = hsv2rgb(h,s,v); // or hsv2rgb([h,s,v]);
+</pre>
+
+whereas
+* r,g,b (red, green, blue)
+* h,s,l (hue, saturation, lightness)
+* h,s,v (hue, saturation, value)
+
 ### Echo
 <pre>
 a = 1, b = 2;
