@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.015 (2013/04/05) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.016 (2013/04/07) - Note: This Is Work In Progress**
 
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
@@ -501,8 +501,6 @@ You essentially extrude any 2D polygon (circle, square or polygon).
 
 ## Solid from Slices
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/from_slices.png">
-
 solidFromSlices() provides the ability to create a solid from a couple of polygons (e.g. also transition from a triangle to a square or any form), and those polygons can be transformed like with translate, and rotate while in transition.
 
 solidFromSlices() is defined from CSG.Polygon instance and static method CSG.fromSlices, both methods generates a solid from provided options.
@@ -525,7 +523,8 @@ var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).  // initial polygo
    });
 </pre>
 
-Here the source code of the "Double Screw" as illustrated above:
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/from_slices.png">
+
 <pre>
 function main(params) {
     var sqrt3 = Math.sqrt(3) / 2;
