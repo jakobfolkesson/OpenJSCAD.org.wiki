@@ -499,6 +499,22 @@ rotate_extrude({fn:4}, polygon({points:[ [0,0],[2,1],[1,2],[1,3],[3,4],[0,5] ]})
 
 You essentially extrude any 2D polygon (circle, square or polygon).
 
+## Solid from Slices
+
+(detailed description coming soon) 
+<pre>
+var csg = new CSG.Polygon.createFromPoints([ [0,1], ... ]).
+   solidFromSlices({
+      numslices: num, 
+      loop: true|false, 
+      callback: function(t,slice) {
+         // t: 0..1
+         // slice: 0 .. (numslices-1)
+         return this.rotate(...).setColor(..);
+      }
+   });
+</pre>
+
 ## Expansion & Contraction
 Expansion can be seen as the 3D convolution of an object with a sphere. Contraction is the reverse: the area outside the solid is expanded, and this is then subtracted from the solid. 
 
