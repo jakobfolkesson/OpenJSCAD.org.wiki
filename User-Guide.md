@@ -700,7 +700,7 @@ color([1,0.5,0.3],sphere(1),cube(2));
 sphere(1).setColor(1,0.5,0.3);    // object-oriented
 </pre>
 
-and follow functions help:
+and following functions to convert between color spaces:
 <pre>
 var hsl = rgb2hsl(r,g,b); // or rgb2hsl([r,g,b]);
 var rgb = hsl2rgb(h,s,l); // or hsl2rgb([h,s,l]);
@@ -712,6 +712,8 @@ whereas
 * r,g,b (red, green, blue)
 * h,s,l (hue, saturation, lightness)
 * h,s,v (hue, saturation, value)
+
+E.g. to create a rainbow, t = 0..1 and .setColor(hsl2rgb(t,1,0.5))
 
 ### Echo
 <pre>
