@@ -503,15 +503,17 @@ You essentially extrude any 2D polygon (circle, square or polygon).
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/from_slices.png">
 
-solidFromSlices() defined from CSG.Polygon instance and static method CSG.fromSlices, both methods generates a solid from provided options.
+solidFromSlices() provides the ability to create a solid from a couple of polygons (e.g. also transition from a triangle to a square or any form), and those polygons can be transformed like with translate, and rotate while in transition.
+
+solidFromSlices() is defined from CSG.Polygon instance and static method CSG.fromSlices, both methods generates a solid from provided options.
 
 * @parameter {Object} options It provide slices to generate a solid. Each slice is a convex polygon in 3D space. The necessity of the convex limit is being evaluated. For proper result slices must be similar oriented - an angle between their normals should be less 180 degrees.
 * numslices {Number} - number of slices to be generated. Must be 2 or more. The first and the last slices are used as bottom and top facets.
-* callback {Function} - A function(t, sliceN) generating slices. It receives 2 parameters: t - [0..1], where 0 - corresponds the bottom facet and 1 - to the top. sliceN - [0..numslices-1] the current slice number. The callback is called in context of the CSG.Polygon. Thus slices can be generated from the initial polygon by transforming it. Look at "<a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/slices/tor.jscad">Tor</a>" example.
-* loop {Boolean} - If true the bottom and the top are not generated and a solid becomes a loop. Look at "Multi-color Tor" example.
+* callback {Function} - A function(t, sliceN) generating slices. It receives 2 parameters: t - [0..1], where 0 - corresponds the bottom facet and 1 - to the top. sliceN - [0..numslices-1] the current slice number. The callback is called in context of the CSG.Polygon. Thus slices can be generated from the initial polygon by transforming it. Look at "<a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/slices/tor.jscad">Tor (multi-color)</a>" example.
+* loop {Boolean} - If true the bottom and the top are not generated and a solid becomes a loop. Look at "<a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/slices/tor.jscad">Tor (multi-color)</a>" example again.
  
 <pre>
-var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).
+var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).  // initial polygon
    solidFromSlices({
       numslices: num,              // amount of slices
       loop: true|false,            // final CSG is close by looping (start = end) like a torus
@@ -523,6 +525,35 @@ var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).
    });
 </pre>
 
+Here the source code of the "Double Screw" as illustrated above:
+<pre>
+function main(params) {
+    var sqrt3 = Math.sqrt(3) / 2;
+    var radius = 10;
+
+    var hex = CSG.Polygon.createFromPoints([
+        [radius, 0, 0],
+        [radius / 2, radius * sqrt3, 0],
+        [-radius / 2, radius * sqrt3, 0],
+        [-radius, 0, 0],
+        [-radius / 2, -radius * sqrt3, 0],
+        [radius / 2, -radius * sqrt3, 0]
+    ]).setColor([0, 0.8, 0);
+
+    var angle = 5;
+    return hex.solidFromSlices({
+      numslices: 720 / angle,
+      callback: function(t, slice) {
+         var coef = 1 - t * 0.8;
+         return this.rotateZ(5 * slice).scale(coef).translate([radius * 4 * t, t * 15, 0]).rotate(
+            [0,20,0],
+            [-1, 0, 0],
+            angle * slice
+         );
+      }
+   });
+}
+</pre>
 ## Expansion & Contraction
 Expansion can be seen as the 3D convolution of an object with a sphere. Contraction is the reverse: the area outside the solid is expanded, and this is then subtracted from the solid. 
 
