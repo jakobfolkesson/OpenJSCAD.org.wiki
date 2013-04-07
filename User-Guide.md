@@ -507,14 +507,13 @@ solidFromSlices() defined from CSG.Polygon instance and static method CSG.fromSl
 
 * numslices {Number} - number of slices to be generated. Must be 2 or more. The first and the last slices are used as bottom and top facets.
 * callback {Function} - A function(t, sliceN) generating slices. It receives 2 parameters: t - [0..1], where 0 - corresponds the bottom facet and 1 - to the top. sliceN - [0..numslices-1] the current slice number. The callback is called in context of the CSG.Polygon. Thus slices can be generated from the initial polygon by transforming it. Look at "<a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/slices/tor.jscad">Tor</a>" example.
-
 * loop {Boolean} - If true the bottom and the top are not generated and a solid becomes a loop. Look at "Multi-color Tor" example.
  
 <pre>
 var csg = new CSG.Polygon.createFromPoints([ [0,1,0], ... ]).
    solidFromSlices({
       numslices: num,              // amount of slices
-      loop: true|false,            // 
+      loop: true|false,            // final CSG is close by looping (start = end) like a torus
       callback: function(t,slice) {
          // t: 0..1
          // slice: 0 .. (numslices-1)
