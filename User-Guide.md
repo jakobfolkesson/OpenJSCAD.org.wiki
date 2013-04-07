@@ -537,7 +537,7 @@ function main(params) {
         [-radius, 0, 0],
         [-radius / 2, -radius * sqrt3, 0],
         [radius / 2, -radius * sqrt3, 0]
-    ]).setColor([0, 0.8, 0);
+    ]);
 
     var angle = 5;
     return hex.solidFromSlices({
