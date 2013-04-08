@@ -89,7 +89,7 @@ You can give other people a link to a specific example:
 * <b><a href="http://openjscad.org/#examples/slices/tor.jscad">http://openjscad.org/#examples/slices/tor.jscad</a></b>
 * <b>http://localhost/OpenJSCAD.org/#examples/slices/tor.jscad</b>
 
-In case you reference a JSCAD, the *include()* is supported.
+In case you reference a JSCAD, the <b>include()</b> is supported.
 
 ####Remote
 * <b><a href="http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad">http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad</a></b>
@@ -97,7 +97,7 @@ In case you reference a JSCAD, the *include()* is supported.
 * <b><a href="http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT">http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT</a></b> (SCAD)
 * <b><a href="http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf">http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf</a></b> (AMF)
 
-In case you reference a .JSCAD, the *include()* is not supported.
+In case you reference a .JSCAD, the <b>include()</b> is <u>not supported</u> (perhaps later).
 
 ## Anatomy of a JSCAD (.jscad) File
 
