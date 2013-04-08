@@ -452,7 +452,7 @@ var curvedpath = CSG.Path2D.arc({
 
 ## Hull
 
-You can hull multiple 2D polygons (e.g. circle(), square(), polygon()) together:
+You can convex hull multiple 2D polygons (e.g. circle(), square(), polygon()) together:
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/hull.png">
 
