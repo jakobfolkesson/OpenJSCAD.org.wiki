@@ -85,13 +85,13 @@ When you drag & drop files, the language or file-format is set according the fil
 ###Direct Link for Local or Remote JSCAD, SCAD, STL and AMF
 
 You can give other people a link to a specific example:
-*Local*: 
+####Local 
 * <b><a href="http://openjscad.org/#examples/slices/tor.jscad">http://openjscad.org/#examples/slices/tor.jscad</a></b>
 * <b>http://localhost/OpenJSCAD.org/#examples/slices/tor.jscad</b>
 
 In case you reference a JSCAD, the *include()* is supported.
 
-*Remote*:
+####Remote*
 * <b><a href="http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad">http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad</a></b>
 * <b><a href="http://openjscad.org/#http://www.thingiverse.com/download:164128">http://openjscad.org/#http://www.thingiverse.com/download:164128</a></b> (STL)
 * <b><a href="http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT">http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT</a></b> (SCAD example)
