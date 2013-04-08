@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.016 (2013/04/07) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.016 (2013/04/08) - Note: This Is Work In Progress**
 
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
@@ -156,7 +156,7 @@ Spheres can be created like this:
 sphere();                          // openscad like
 sphere(1);
 sphere({r: 2});
-sphere({r: 2, center: true});      
+sphere({r: 2, center: true});      // center: true (default) (note: OpenSCAD doesn't support center for sphere)
 sphere({r: 2, center: [true, true, false]}); // individual axis center 
 sphere({r: 10, fn: 100 });
 
