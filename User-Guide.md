@@ -131,7 +131,7 @@ cube();                            // openscad like
 cube(1);
 cube({size: 1});
 cube({size: [1,2,3]});
-cube({size: 1, center: true});     // center: false (default)
+cube({size: 1, center: true});     // default center:false
 cube({size: 1, center: [true,true,false]}); // individual axis center true or false
 cube({size: [1,2,3], round: true});
 
@@ -155,8 +155,8 @@ Spheres can be created like this:
 <pre>
 sphere();                          // openscad like
 sphere(1);
-sphere({r: 2});
-sphere({r: 2, center: true});      // center: true (default) (note: OpenSCAD doesn't support center for sphere but we do)
+sphere({r: 2});                    // Note: center:true is default (unlike other primitives, as OpenSCAD)
+sphere({r: 2, center: false});     // Note: OpenSCAD doesn't support center for sphere but we do
 sphere({r: 2, center: [true, true, false]}); // individual axis center 
 sphere({r: 10, fn: 100 });
 
@@ -178,7 +178,7 @@ whereas fn is the amount of segments to approximate a sphere (default 32, total 
 Cylinders and cones can be created like this:
 <pre>
 cylinder({r: 1, h: 10});                 // openscad like
-cylinder({r: 1, h: 10, center: true});   // center: false (default)
+cylinder({r: 1, h: 10, center: true});   // default: center:false
 cylinder({r: 1, h: 10, center: [true, true, false]});  // individual x,y,z center flags
 cylinder({r: 1, h: 10, round: true});
 cylinder({r1: 3, r2: 0, h: 10});
