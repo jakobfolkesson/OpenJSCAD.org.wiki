@@ -156,7 +156,7 @@ Spheres can be created like this:
 sphere();                          // openscad like
 sphere(1);
 sphere({r: 2});
-sphere({r: 2, center: true});      // center: true (default) (note: OpenSCAD doesn't support center for sphere)
+sphere({r: 2, center: true});      // center: true (default) (note: OpenSCAD doesn't support center for sphere but we do)
 sphere({r: 2, center: [true, true, false]}); // individual axis center 
 sphere({r: 10, fn: 100 });
 
