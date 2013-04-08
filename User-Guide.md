@@ -132,7 +132,7 @@ cube(1);
 cube({size: 1});
 cube({size: [1,2,3]});
 cube({size: 1, center: true});     // center: false (default)
-cube({size: 1, center: [true,true,false]}); // individual x,y,z center true or false
+cube({size: 1, center: [true,true,false]}); // individual axis center true or false
 cube({size: [1,2,3], round: true});
 
 CSG.cube();                        // object-oriented
@@ -156,7 +156,8 @@ Spheres can be created like this:
 sphere();                          // openscad like
 sphere(1);
 sphere({r: 2});
-sphere({r: 2, center: true});
+sphere({r: 2, center: true});      
+sphere({r: 2, center: [true, true, false]}); // individual axis center 
 sphere({r: 10, fn: 100 });
 
 CSG.sphere();                      // object-oriented
