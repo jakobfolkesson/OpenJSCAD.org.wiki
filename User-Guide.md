@@ -449,6 +449,18 @@ var curvedpath = CSG.Path2D.arc({
 });
 </pre>
 
+
+## Hull
+
+You can hull() multiple CAG (2D forms) together:
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/hull.png">
+
+<pre>
+var h = hull( square(10),circle(10).translate([10,10,0]) );
+linear_extrude({ height: 10 }, h);
+</pre>
+
 ## Extruding / Extrusion
 
 ### Linear Extrude
