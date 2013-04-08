@@ -94,8 +94,8 @@ In case you reference a JSCAD, the *include()* is supported.
 ####Remote
 * <b><a href="http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad">http://openjscad.org/#http://openjscad.org/examples/slices/tor.jscad</a></b>
 * <b><a href="http://openjscad.org/#http://www.thingiverse.com/download:164128">http://openjscad.org/#http://www.thingiverse.com/download:164128</a></b> (STL)
-* <b><a href="http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT">http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT</a></b> (SCAD example)
-* <b><a href="http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf">http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf</a></b>
+* <b><a href="http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT">http://openjscad.org/#http://pastebin.com/raw.php?i=5RbzVguT</a></b> (SCAD)
+* <b><a href="http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf">http://openjscad.org/#http://amf.wikispaces.com/file/view/Rook.amf/268219202/Rook.amf</a></b> (AMF)
 
 In case you reference a .JSCAD, the *include()* is not supported.
 
