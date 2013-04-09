@@ -728,11 +728,11 @@ return cube3;
 
 ### Color
 <pre>
-color([1,0.5,0.3],sphere(1));     // openscad like
+color([1,0.5,0.3],sphere(1));                      // openscad like
 color([1,0.5,0.3],sphere(1),cube(2));
-color("Red",sphere(),cube().translate([2,0,0]));   // named color
+color("Red",sphere(),cube().translate([2,0,0]));   // named color (case-insensitive)
 
-sphere().setColor(1,0.5,0.3);    // object-oriented
+sphere().setColor(1,0.5,0.3);                      // object-oriented
 sphere().setColor([1,0.5,0.3]);   
 </pre>
 
