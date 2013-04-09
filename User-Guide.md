@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.016 (2013/04/08) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.016 (2013/04/09) - Note: This Is Work In Progress**
 
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
@@ -101,10 +101,11 @@ In case you reference a .JSCAD, the <b>include()</b> is <u>not supported</u> (pe
 
 ## Anatomy of a JSCAD (.jscad) File
 
-A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object:
+A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object or an array of non-intersecting CSG objects:
 <pre>
 function main() {
-   return union(sphere(), ...);
+   return union(sphere(), ...);    // an union of objects or
+   return [sphere(), ...];        // an array of non-intersecting objects
 }
 </pre>
 or like this:
@@ -116,17 +117,18 @@ function a() {
 }
 function main() {
    a();
-   return union(w);
+   return w;
 }
 </pre>
 
 but this does **not work**:
 <pre>
 var w = new Array();
-w.push( sphere() );
+w.push( sphere() );                    // Note: it's not within a function (!!)
 w.push( cube().translate([2,0,0]) );
+
 function main() {
-    return union(w);
+    return w;
 }
 </pre>
 as all CSG creations, like 3D primitives, have to occur within functions which are called eventually through ``main()``.
