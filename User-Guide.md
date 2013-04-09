@@ -730,9 +730,13 @@ return cube3;
 <pre>
 color([1,0.5,0.3],sphere(1));     // openscad like
 color([1,0.5,0.3],sphere(1),cube(2));
+color("Red",sphere(),cube().translate([2,0,0]));   // named color
 
-sphere(1).setColor(1,0.5,0.3);    // object-oriented
+sphere().setColor(1,0.5,0.3);    // object-oriented
+sphere().setColor([1,0.5,0.3]);   
 </pre>
+
+See <a href="http://en.wikipedia.org/wiki/Web_colors">Wikipedia: Web Colors</a> for all available named colors sorted by tone.
 
 and following functions to convert between color spaces:
 <pre>
