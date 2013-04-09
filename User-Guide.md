@@ -738,6 +738,23 @@ sphere().setColor([1,0.5,0.3]);
 
 See <a href="http://en.wikipedia.org/wiki/Web_colors">Wikipedia: Web Colors</a> for all available named colors sorted by tone.
 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/colors.png">
+
+<pre>
+var o = [];
+o.push( color([1,0,0],sphere()) );
+o.push( color([0,1,0],cube()) );
+o.push( color([0,0,1],cylinder()) );
+
+o.push( color("red",sphere()) );
+o.push( color("green", cube()) );
+o.push( color("blue", cylinder()) );
+
+for(var i=0; i<1; i+=1/12) {
+   o.push( cube().setColor(hsl2rgb(i,1,0.5)) );
+}
+</pre>
+
 and following functions to convert between color spaces:
 <pre>
 var hsl = rgb2hsl(r,g,b); // or rgb2hsl([r,g,b]);
