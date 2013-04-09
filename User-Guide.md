@@ -750,7 +750,7 @@ o.push( color("red",sphere()) );
 o.push( color("green", cube()) );
 o.push( color("blue", cylinder()) );
 
-for(var i=0; i<1; i+=1/12) {
+for(var i=0; i&lt;1; i+=1/12) {
    o.push( cube().setColor(hsl2rgb(i,1,0.5)) );
 }
 </pre>
