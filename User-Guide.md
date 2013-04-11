@@ -762,7 +762,40 @@ See <a href="http://en.wikipedia.org/wiki/Web_colors">Wikipedia: Web Colors</a> 
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/colors.png">
 
+code excerpt:
+<pre>
+o.push( color([1,0,0],sphere()) );
+o.push( color([0,1,0],cube()) );
+o.push( color([0,0,1],cylinder()) );
+
+o.push( color("red",sphere()) );
+o.push( color("green", cube()) );
+o.push( color("blue", cylinder()) );
+
+for(var i=0; i&lt;1; i+=1/12) {
+   o.push( cube().setColor(hsl2rgb(i,1,0.5)) );
+}
+</pre>
+
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/transparency.png">
+
+code:
+<pre>
+function main() {
+   var o = [];
+   for(var i=0; i&lt;8; i++) {
+      o.push(cylinder({r:3,h:20}).
+         setColor(
+            hsl2rgb(i/8,1,0.5).  // hsl to rgb, creating rainbox [r,g,b]
+            concat(1/8+i/8)      // and add to alpha to make it [r,g,b,a]
+         ).translate([(i-3)*7.5,0,0])
+      );
+   }
+   o.push(color("red",cube(5)).translate([-4,-10,0]));
+   o.push(color("red",0.5,cube(5)).translate([4,-10,0]));
+   return o;
+}
+</pre>
 
 and following functions to convert between color spaces:
 <pre>
