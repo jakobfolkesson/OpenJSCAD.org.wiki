@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/11) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.017 (2013/04/12) - Note: This Is Work In Progress**
 
 ## Introduction
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
@@ -34,7 +34,7 @@ where you can
 ### Local Installation (Offline)
 
 Prerequisites:
-* install **[NodeJS](http://nodejs.org/)** (e.g. ``apt-get install nodejs``), <b>be aware NodeJS > 0.8.1</b> (Ubuntu 12.04 installs NodeJS 0.6.1).
+* install **[NodeJS](http://nodejs.org/)** (e.g. ``apt-get install nodejs``), <b>be aware NodeJS &gt;= 0.8.1</b> (Ubuntu 12.04 installs NodeJS 0.6.1).
 
 **Note:** check how the actual NodeJS executable is named, either `/usr/local/bin/node` (default) or `/usr/bin/nodejs` and edit `openjscad` first line accordingly.
 
