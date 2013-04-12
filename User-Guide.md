@@ -1166,7 +1166,7 @@ var point = line.intersectWithLine(line2);        // intersection of two lines, 
 <pre>
 // main.jscad
 
-include("myLib.jscad");
+include("lib.jscad");
 
 function main() {
    return myLib.b(2);
@@ -1174,14 +1174,15 @@ function main() {
 </pre>
 and
 <pre>
-// myLib.jscad
+// lib.jscad
 
-myLib = function() {};
-myLib.a = function(n) {                      
-   return n*2;  
-}
-myLib.b = function(n) {  
-   return sphere(myLib.a(n));  
+myLib = function() {
+   var a = function(n) {  // internal 
+      return n*2;  
+   }
+   myLib.b = function(n) {      // public 
+      return sphere(a(n));  
+   }
 }
 </pre>
 
