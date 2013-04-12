@@ -797,7 +797,10 @@ function main() {
 }
 </pre>
 
-and following functions to convert between color spaces:
+*Note:* there are some <a href="http://www.opengl.org/wiki/Transparency_Sorting">OpenGL Transparency Limitations</a>, e.g. depending on the order you might not see through otherwise partially transparent objects.
+
+####Color Spacing Conversion
+Following functions to convert between color spaces:
 <pre>
 var hsl = rgb2hsl(r,g,b); // or rgb2hsl([r,g,b]);
 var rgb = hsl2rgb(h,s,l); // or hsl2rgb([h,s,l]);
