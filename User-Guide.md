@@ -1,8 +1,8 @@
 **OpenJSCAD.org Version 0.017 (2013/04/12) - Note: This Is Work In Progress**
 
 ## Introduction
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/logo.png" align=right width=256>
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-02.png" align=right>
 
 Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Github)](http://joostn.github.com/OpenJsCad/), which itself was inspired by [OpenSCAD.org](http://openscad.org), and essentially provides a programmers approach with **JavaScript** to develop 3D models, in particular this enhancement is tuned toward creating models for 3D printing.
 
@@ -13,7 +13,6 @@ Just for sake of providing context, **OpenJSCAD.org** is built on [OpenJsCad (Gi
 read on this documentation.
 
 ## Web Browser & Command-Line Interface aka "Dual Use"
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/drawing-01.png" align=right>
 
 ### Web Browser (Online, Local & Offline)
 
