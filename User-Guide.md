@@ -56,12 +56,12 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 <pre>
 % cd examples
-% openjscad example000.jscad
-% openjscad example000.jscad -o test.stl
-% openjscad example00.jscad -of stl
+% openjscad logo.jscad
+% openjscad logo.jscad -o test.stl
+% openjscad logo.jscad -of stl
 </pre>
 
-which creates ``example000.stl`` or ``test.stl``. 
+which creates ``logo.stl`` or ``test.stl``. 
 
 Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and create .jscad, .stl or .amf:
 <pre>
