@@ -58,6 +58,7 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 % cd examples
 % openjscad example000.jscad
 % openjscad example000.jscad -o test.stl
+% openjscad example00.jscad -of stl
 </pre>
 
 which creates ``example000.stl`` or ``test.stl``. 
@@ -68,8 +69,12 @@ Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and creat
 % openjscad example001.scad -o example001.stl
 % openjscad frog.stl -o frog.jscad
 % openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
-% openjscad example001.jscad -o example001.amf
+% openjscad example001.jscad -o example001.amf  
+% openjscad example001.jscad -of amf          # creates example001.amf
 </pre>
+
+* -o stands for output
+* -of stands for output format (jscad, stl, amf)
 
 ##Language / File Format Support
 
