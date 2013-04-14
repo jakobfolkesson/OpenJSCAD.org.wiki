@@ -73,8 +73,8 @@ Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and creat
 % openjscad example001.jscad -of amf          # creates example001.amf
 </pre>
 
-* -o stands for output
-* -of stands for output format (jscad, stl, amf)
+* ``-o`` stands for output
+* ``-of`` stands for output format (jscad, stl, amf)
 
 ##Language / File Format Support
 
