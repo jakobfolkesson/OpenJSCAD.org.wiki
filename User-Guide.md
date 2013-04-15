@@ -18,7 +18,7 @@ read on this documentation.
 
 **[OpenJSCAD.org](http://openjscad.org)** contains the editor (Graphical User Interface) for you:
 
-<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-01.png" width=400>
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-01.png" width=600>
 
 where you can 
 * edit online using the built-in editor, and also 
