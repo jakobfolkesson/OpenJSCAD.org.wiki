@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/14) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.017 (2013/04/15) - Note: This Is Work In Progress**
 
 ## Introduction
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
