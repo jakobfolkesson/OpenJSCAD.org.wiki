@@ -68,13 +68,15 @@ Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and creat
 % openjscad example001.scad -o example001.jscad
 % openjscad example001.scad -o example001.stl
 % openjscad frog.stl -o frog.jscad
-% openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl 
+% openjscad frog.stl -o frog2.stl             # does actually stl -> jscad -> stl (ascii)
 % openjscad example001.jscad -o example001.amf  
 % openjscad example001.jscad -of amf          # creates example001.amf
+% openjscad example001.jscad -of stlb         # creates example001.stl (binary)
+% openjscad example001.jscad -of stlb -o test.stl
 </pre>
 
 * ``-o`` stands for output
-* ``-of`` stands for output format (jscad, stl, amf)
+* ``-of`` stands for output format (jscad, stl (default), stla, stlb, amf)
 
 ##Language / File Format Support
 
