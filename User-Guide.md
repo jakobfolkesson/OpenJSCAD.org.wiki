@@ -1165,7 +1165,7 @@ var p = line.closestPoint(point);                 // projection of point onto th
 var point = line.intersectWithLine(line2);        // intersection of two lines, returns CSG.Vector2D
 </pre>
 
-#Including Files
+##Including Files
 
 **include()** allows to include other JSCAD files (also recursively), e.g. 
 <pre>
@@ -1228,7 +1228,7 @@ Depending on your browser and your local setup, following applies:
 * **Opera**: not yet working (WebGL support not yet available)
 * **IE10**: not yet working (WebGL support not yet available)
 
-#Addendum
+##Addendum
 * [OpenJsCad Documentation](http://joostn.github.com/OpenJsCad/), object-oriented only approach, most information from there is included here too
 
 
