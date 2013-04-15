@@ -1,3 +1,4 @@
+#Table of Contents
   * [Introduction](User-Guide#introduction)
   * [Web Browser & Command-Line Interface aka "Dual Use"](User-Guide#web-browser--command-line-interface-aka-dual-use)
    * [Web Browser (Online, Local & Offline)](User-Guide#web-browser-online-local--offline)
