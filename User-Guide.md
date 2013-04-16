@@ -52,8 +52,6 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 #### Command-Line Interface (Offline)
 
-**Note**: `openjscad` references NodeJS at `/usr/local/bin/node` if yours is different, edit the first line of `openjscad` accordingly and `make install` again, then continue with an example:
-
 <pre>
 % cd examples
 % openjscad logo.jscad
@@ -63,7 +61,7 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 which creates ``logo.stl`` or ``test.stl``. 
 
-Additional you can import OpenSCAD .scad, STL .stl and AMF .amf files, and create .jscad, .stl or .amf:
+Additional you can import OpenSCAD (.scad), STL ASCII or Binary (.stl) and AMF (.amf) files, and create .jscad, .stl (ASCII or Binary) or .amf:
 <pre>
 % openjscad example001.scad -o example001.jscad
 % openjscad example001.scad -o example001.stl
