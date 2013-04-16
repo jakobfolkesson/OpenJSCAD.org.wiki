@@ -860,7 +860,7 @@ sqrt(a);
 round(a);
 </pre>
 
-##Direct OpenSCAD (.scad) Import
+##Direct OpenSCAD Source Import
 
 An OpenSCAD (.scad) translator & importer is included in OpenJSCAD, following features aren't working yet:
 * DXF import and manipulation (e.g. import_dxf, dxf-cross, dxf_dim functions).
