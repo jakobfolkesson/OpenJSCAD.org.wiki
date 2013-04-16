@@ -103,9 +103,9 @@ In case you reference a JSCAD, the <b>include()</b> is supported.
 
 In case you reference a .JSCAD, the <b>include()</b> is <u>not supported</u> (perhaps later).
 
-## Anatomy of a JSCAD (.jscad) File
+## Anatomy of a JSCAD File
 
-A .jscad file has to have at least one function defined, the ``main()``, which has to return a CSG object or an array of non-intersecting CSG objects:
+An OpenJSCAD .jscad file has to have at least one function defined, the ``main()``, unless it's a library or helper (multiple files), which has to return a CSG object or an array of non-intersecting CSG objects:
 <pre>
 function main() {
    return union(sphere(), ...);    // an union of objects or
@@ -877,9 +877,9 @@ then the source-code is considered OpenSCAD syntax.
 
 Further CAD languages support might arrive at a later time.
 
-## Converting OpenSCAD (.scad) to OpenJSCAD (.jscad)
+## Converting OpenSCAD to OpenJSCAD
 
-In order to translate your .scad into native .jscad code, consider this comparison:
+In order to translate your OpenSCAD .scad into native OpenJSCAD .jscad code, consider this comparison:
 <table><tr><td width=50% valign=top>
 <b>OpenSCAD (.scad)</b>
 <pre>
