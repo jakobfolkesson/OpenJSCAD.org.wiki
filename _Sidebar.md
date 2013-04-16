@@ -46,7 +46,7 @@
    * [Color Spacing Conversion](User-Guide#color-spacing-conversion)
   * [Echo](User-Guide#echo)
  * [Mathematical Functions](User-Guide#mathematical-functions)
- * [Direct OpenSCAD (.scad) Import](User-Guide#direct-openscad-scad-import)
+ * [Direct OpenSCAD Source Import](User-Guide#direct-openscad-source-import)
  * [Converting OpenSCAD to OpenJSCAD](User-Guide#converting-openscad-to-openjscad)
  * [Interactive Parametric Models](User-Guide#interactive-parametric-models)
  * [Orthonormal Basis](User-Guide#orthonormal-basis)
