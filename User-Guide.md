@@ -864,8 +864,8 @@ round(a);
 
 An OpenSCAD (.scad) translator & importer is included in OpenJSCAD, following features aren't working yet:
 * DXF import and manipulation (e.g. import_dxf, dxf-cross, dxf_dim functions).
-* rotate_extrude() (**Note:** OpenJSCAD supports rotate_extrude() )
-* minkowski() and hull() transformations (**Note:** OpenJSCAD supports hull() )
+* rotate_extrude() (**Note**: OpenJSCAD supports rotate_extrude() )
+* minkowski() and hull() transformations (**Note**: OpenJSCAD supports hull() )
 * $fa, $fs global variables.
 * Modifier characters: #, !, %
 
