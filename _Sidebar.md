@@ -32,6 +32,7 @@
  * [2D Transformations](User-Guide#2d-transformations)
  * [2D Paths](User-Guide#2d-paths)
  * [Hull](User-Guide#hull)
+ * [Chain Hull](User-Guide#chain-hull)
  * [Extruding / Extrusion](User-Guide#extruding--extrusion)
   * [Linear Extrude](User-Guide#linear-extrude)
   * [Rectangular Extrude](User-Guide#rectangular-extrude)
