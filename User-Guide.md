@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/15) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.017 (2013/04/19) - Note: This Is Work In Progress**
 
 ## Introduction
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -466,6 +466,18 @@ You can convex hull multiple 2D polygons (e.g. circle(), square(), polygon()) to
 var h = hull( square(10),circle(10).translate([10,10,0]) );
 
 linear_extrude({ height: 10 }, h);
+</pre>
+
+## Chain Hull
+
+Chained hulling is a variant of hull on multiple 2D forms, essentially sequential hulling and then union those:
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/chain_hull.png">
+
+<pre>
+chain_hull(circle(),circle().translate([2,0,0]),circle().translate([2,2,0]));
+chain_hull({closed: true},      // default is false
+   circle(),circle().translate([2,0,0]),circle().translate([2,2,0]));
 </pre>
 
 ## Extruding / Extrusion
