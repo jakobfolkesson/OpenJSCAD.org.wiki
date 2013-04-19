@@ -470,13 +470,19 @@ linear_extrude({ height: 10 }, h);
 
 ## Chain Hull
 
-Chained hulling is a variant of hull on multiple 2D forms, essentially sequential hulling and then union those:
+Chained hulling is a variant of hull on multiple 2D forms, essentially sequential hulling and then union those, based on an idea by <a href="https://plus.google.com/u/0/105535247347788377245/posts/aZGXKFX1ACN">Whosa whatsis</a>:
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/chain_hull.png">
 
 <pre>
-chain_hull(circle(),circle().translate([2,0,0]),circle().translate([2,2,0]));
-chain_hull({closed: true},      // default is false
+chain_hull( 
+    circle(), circle().translate([2,0,0]), ... );   // list of CAG/2D forms
+
+var a = [];
+a.push(circle()); 
+chain_hull( a );                       // array of CAG/2D forms
+
+chain_hull({closed: true},             // default is false
    circle(),circle().translate([2,0,0]),circle().translate([2,2,0]));
 </pre>
 
