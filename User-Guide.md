@@ -519,11 +519,11 @@ Simplified (openscad like, even though OpenSCAD doesn't provide this) via rectan
 * w: width (default: 1), 
 * h: height (default: 1), 
 * fn: resolution (default: 8), and 
-* closed: whether path is closed or not (default: true)
+* closed: whether path is closed or not (default: false)
 
 <pre>
 ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ],  // path is an array of 2d coords
-    {w: 1, h: 3, closed: false});
+    {w: 1, h: 3, closed: true});
 </pre>
 
 or more low-evel and object-oriented via rectangularExtrude(), with following unnamed variables:
