@@ -282,7 +282,7 @@ solid = CSG.fromPolygons(polygons);
 
 ###Text
 
-``vector_text`` and ``vector_char`` give you line segments of a text or character rendered in vector:
+``vector_text(x,y,string)`` and ``vector_char(x,y,char)`` give you line segments of a text or character rendered in vector:
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/text.png">
 
@@ -295,6 +295,7 @@ l.forEach(function(pl) {                   // pl = polyline (not closed)
 return union(o);
 </pre>
 
+Also multiple-line with "\n" is supported, for now just left-align is supported. If you want to dive more into the details, you can request a single character:
 <pre>
 var c = vector_char(x,y,"A");
 c.width;    // width of the vector font rendered character
