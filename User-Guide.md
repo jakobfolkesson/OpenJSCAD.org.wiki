@@ -280,7 +280,7 @@ polygons.push(new CSG.Polygon([
 solid = CSG.fromPolygons(polygons);
 </pre>
 
-###Text 
+###Text
 
 ``vector_text`` and ``vector_char`` give you line segments of a text or character rendered in vector:
 <pre>
