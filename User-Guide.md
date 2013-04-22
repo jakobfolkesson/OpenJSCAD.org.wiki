@@ -284,18 +284,18 @@ solid = CSG.fromPolygons(polygons);
 
 ``vector_text`` and ``vector_char`` give you line segments of a text or character rendered in vector:
 <pre>
-var l = vector_text(0,0,"Hello World!");   // l contains a list of lines to be drawn
+var l = vector_text(0,0,"Hello World!");   // l contains a list of polylines to be drawn
 var o = [];
-l.forEach(function(pl) {                   // ls = polyline (not closed)
-   o.push(rectangular_extrude(pl, {w: 2, h: 2}));
+l.forEach(function(pl) {                   // pl = polyline (not closed)
+   o.push(rectangular_extrude(pl, {w: 2, h: 2}));   // extrude it to 3D
 });
 return union(o);
 </pre>
 
 <pre>
 var c = vector_char(x,y,"A");
-c.width; // contains width of the vector font rendered character
-c.segments; // contains array of segments (which themselves a polylines)
+c.width;    // width of the vector font rendered character
+c.segments; // array of segments / polylines
 </pre>
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/text.png">
