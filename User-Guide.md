@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/19) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.017 (2013/04/22) - Note: This Is Work In Progress**
 
 ## Introduction
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -279,6 +279,26 @@ polygons.push(new CSG.Polygon([
 // add more polygons and finally:
 solid = CSG.fromPolygons(polygons);
 </pre>
+
+## Text 
+
+``vector_text`` and ``vector_char`` give you line segments of a text or character rendered in vector:
+<pre>
+var l = vector_text(0,0,"Hello World!");   // l contains a list of lines to be drawn
+var o = [];
+l.forEach(function(pl) {                   // ls = polyline (not closed)
+   o.push(rectangular_extrude(pl, {w: 2, h: 2}));
+});
+return union(o);
+</pre>
+
+<pre>
+var c = vector_char(x,y,"A");
+c.width; // contains width of the vector font rendered character
+c.segments; // contains array of segments (which themselves a polylines)
+</pre>
+
+<img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/illu/text.png">
 
 ## 3D Transformations
 
