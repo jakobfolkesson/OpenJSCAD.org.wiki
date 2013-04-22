@@ -16,7 +16,7 @@
   * [Cylinder](User-Guide#cylinder)
   * [Torus](User-Guide#torus)
   * [Polyhedron](User-Guide#polyhedron)
- * [Text ](User-Guide#text-)
+  * [Text ](User-Guide#text-)
  * [3D Transformations](User-Guide#3d-transformations)
   * [Scale](User-Guide#scale)
   * [Rotate](User-Guide#rotate)
