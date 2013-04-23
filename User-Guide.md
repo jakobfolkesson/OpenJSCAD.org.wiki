@@ -334,6 +334,15 @@ translate([0,0,10],obj);  // openscad like
 obj.translate([0,0,10]);  // object-oriented
 </pre>
 
+###Center
+Need to center an object axis-wise:
+<pre>
+cube().center([true,false,true]);
+circle().center([true,true]);
+</pre>
+
+false = do nothing, true = center axis
+
 ###Matrix Operations
 <pre>
 var m = new CSG.Matrix4x4();
