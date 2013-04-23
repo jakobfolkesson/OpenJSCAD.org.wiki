@@ -337,8 +337,7 @@ obj.translate([0,0,10]);  // object-oriented
 ###Center
 Need to center an object axis-wise:
 <pre>
-cube().center([true,false,true]);
-circle().center([true,true]);
+cube().center([true,false,true]);   // center axis-wise [x,y,z]
 </pre>
 
 false = do nothing, true = center axis
@@ -453,6 +452,7 @@ rotate([0,0,90], square());   //     ''
 shape = shape.translate([-2, -2]);   // object-oriented
 shape = shape.rotateZ(20);
 shape = shape.scale([0.7, 0.9]);
+scape = shape.center([true,false]);  // center axis-wise [x,y]
 </pre>
 
 ## 2D Paths
