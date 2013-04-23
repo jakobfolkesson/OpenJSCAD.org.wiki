@@ -21,6 +21,7 @@
   * [Scale](User-Guide#scale)
   * [Rotate](User-Guide#rotate)
   * [Translate](User-Guide#translate)
+  * [Center](User-Guide#center)
   * [Matrix Operations](User-Guide#matrix-operations)
   * [Mirror](User-Guide#mirror)
   * [Union](User-Guide#union)
