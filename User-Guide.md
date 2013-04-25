@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/22) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.017 (2013/04/25) - Note: This Is Work In Progress**
 
 ## Introduction
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -335,12 +335,16 @@ obj.translate([0,0,10]);  // object-oriented
 </pre>
 
 ###Center
-Need to center an object axis-wise:
+Centering an object altogether or axis-wise:
 <pre>
+cube().center(true);                // center all axis
 cube().center([true,false,true]);   // center axis-wise [x,y,z]
 </pre>
 
 false = do nothing, true = center axis
+
+It .center() helps you to compose a symmetric whose complete size you don't know when composing, e.g. from parametric design.
+
 
 ###Matrix Operations
 <pre>
