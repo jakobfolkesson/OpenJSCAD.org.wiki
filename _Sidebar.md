@@ -52,6 +52,7 @@
  * [Direct OpenSCAD Source Import](User-Guide#direct-openscad-source-import)
  * [Converting OpenSCAD to OpenJSCAD](User-Guide#converting-openscad-to-openjscad)
  * [Interactive Parametric Models](User-Guide#interactive-parametric-models)
+  * [Command Line Interface (CLI) & Parameters](User-Guide#command-line-interface-cli--parameters)
  * [Orthonormal Basis](User-Guide#orthonormal-basis)
  * [2D & 3D Math](User-Guide#2d--3d-math)
   * [Vector3D](User-Guide#vector3d)
