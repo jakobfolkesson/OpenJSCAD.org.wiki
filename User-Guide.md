@@ -337,13 +337,16 @@ obj.translate([0,0,10]);  // object-oriented
 ###Center
 Centering an object altogether or axis-wise:
 <pre>
-cube().center(true);                // center all axis
-cube().center([true,false,true]);   // center axis-wise [x,y,z]
+center(true,cube());                // openscad-like all axis
+center([true,true,false],cube());   // openscad-like axis-wise [x,y,z]
+
+cube().center(true);                // object oriented center all axis
+cube().center([true,false,true]);   // object oriented center axis-wise [x,y,z]
 </pre>
 
 false = do nothing, true = center axis
 
-It .center() helps you to compose a symmetric whose complete size you don't know when composing, e.g. from parametric design.
+It center() and .center() helps you to compose a symmetric whose complete size you don't know when composing, e.g. from parametric design.
 
 
 ###Matrix Operations
@@ -450,12 +453,15 @@ var shape1 = CAG.fromPoints([ [0,0],[5,0],[3,5],[0,5] ]);    // object-oriented
 ## 2D Transformations
 
 <pre>
-translate([2,2], circle(1));  // openscad like
-rotate([0,0,90], square());   //     ''
+translate([2,2], circle(1));      // openscad like
+rotate([0,0,90], square());       //     ''
+shape = center(true, shape());    // center both axis
+shape = center([true,false], shape()); // center axis-wise [x,y] 
 
 shape = shape.translate([-2, -2]);   // object-oriented
 shape = shape.rotateZ(20);
 shape = shape.scale([0.7, 0.9]);
+shape = shape.center(true);          // center both axis
 scape = shape.center([true,false]);  // center axis-wise [x,y]
 </pre>
 
