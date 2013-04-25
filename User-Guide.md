@@ -76,6 +76,8 @@ Additional you can import OpenSCAD (.scad), STL ASCII or Binary (.stl) and AMF (
 * ``-o`` stands for output
 * ``-of`` stands for output format (jscad, stl (default), stla, stlb, amf)
 
+See also how to pass variables from CLI the to main(): <a href="https://github.com/Spiritdude/OpenJSCAD.org/wiki/User-Guide#command-line-interface-cli--parameters">Command Line Interface Parameters</a>.
+
 ##Language / File Format Support
 
 Currently following languages and file-formats are supported:
