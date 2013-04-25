@@ -1061,6 +1061,16 @@ or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-03-illu.png" width=600>
 
+###Command Line Interface (CLI) & Parameters
+
+``openjscad`` accepts parameter for the interactive parameters:
+* '--'[name] [value] (e.g. "--thickness 3")
+
+For example:
+<pre>
+% openjscad name_plate.jscad --name "Just Me" --title "Geek" -o amf JustMe.amf
+</pre>
+
 ## Orthonormal Basis
 
 An orthonormal basis can be used to convert 3D points to 2D points by projecting them onto a 3D plane. An orthonormal basis is constructed from a given plane. Optionally a 'right hand' vector can be given, this will become the x axis of the two dimensional plane. If no right hand vector is given, a random one is chosen. 
