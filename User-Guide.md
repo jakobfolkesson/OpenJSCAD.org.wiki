@@ -1064,11 +1064,14 @@ or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples
 ###Command Line Interface (CLI) & Parameters
 
 ``openjscad`` accepts parameter for the interactive parameters:
-* '--'<i>key</i> <i>value</i> (e.g. <b>--thickness 3</b>)
+* --<i>key</i> <i>value</i> (e.g. <b>--thickness 3</b>) or
+* --<i>key</i>=<i>value</i> (e.g. <b>--thickness=3</b>)
+
 
 For example:
 <pre>
 % openjscad name_plate.jscad --name "Just Me" --title "Geek" -o JustMe.amf
+% openjscad name_plate.jscad "--name=Just Me" "--tile=Geek" -o JustMe.amf
 </pre>
 
 ## Orthonormal Basis
