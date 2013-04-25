@@ -1068,7 +1068,7 @@ or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples
 
 For example:
 <pre>
-% openjscad name_plate.jscad --name "Just Me" --title "Geek" -o amf JustMe.amf
+% openjscad name_plate.jscad --name "Just Me" --title "Geek" -o JustMe.amf
 </pre>
 
 ## Orthonormal Basis
