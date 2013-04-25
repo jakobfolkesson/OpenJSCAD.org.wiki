@@ -1064,7 +1064,7 @@ or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples
 ###Command Line Interface (CLI) & Parameters
 
 ``openjscad`` accepts parameter for the interactive parameters:
-* '--'[name] [value] (e.g. "--thickness 3")
+* '--'<i>key</i> <i>value</i> (e.g. "--thickness 3")
 
 For example:
 <pre>
