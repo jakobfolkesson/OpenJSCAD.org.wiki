@@ -193,7 +193,9 @@ CSG.sphere({
   resolution: 32
 });
 </pre>
-whereas fn is the amount of segments to approximate a sphere (default 32, total polygons per sphere fn*fn), in case of ``type: 'geodesic'`` the fn tries to match the one of the non-geodesic approach, yet, actually changes in steps of 6 (e.g. fn=6..11 is the same), fn = 1 reveals the basis of the of the form, the icosahedron.
+whereas fn is the amount of segments to approximate a sphere (default 32, total polygons per sphere fn*fn). 
+
+In case of ``type: 'geodesic'`` the fn tries to match the non-geodesic fn, yet, actually changes in steps of 6 (e.g. fn=6..11 is the same), fn = 1 reveals the base form: the icosahedron.
 
 **Note:** creating sphere(s) and then operate with them (e.g. union(), intersection() etc) slows down rendering / construction procedure due the large amount of polygons in use.
 
