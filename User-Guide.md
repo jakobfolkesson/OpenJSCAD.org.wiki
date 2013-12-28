@@ -569,7 +569,7 @@ Simplified (openscad like, even though OpenSCAD doesn't provide this) via rectan
 * closed: whether path is closed or not (default: false)
 
 <pre>
-ractangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ],  // path is an array of 2d coords
+rectangular_extrude([ [10,10], [-10,10], [-20,0], [-10,-10], [10,-10] ],  // path is an array of 2d coords
     {w: 1, h: 3, closed: true});
 </pre>
 
