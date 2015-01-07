@@ -1,4 +1,4 @@
-**OpenJSCAD.org Version 0.017 (2013/04/25) - Note: This Is Work In Progress**
+**OpenJSCAD.org Version 0.018 (2015/01/07) - Note: This Is Work In Progress**
 
 ## Introduction
 Welcome to **OpenJSCAD.org User & Programming Guide**. 
@@ -61,7 +61,7 @@ Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or
 
 which creates ``logo.stl`` or ``test.stl``. 
 
-Additional you can import OpenSCAD (.scad), STL ASCII or Binary (.stl) and AMF (.amf) files, and create .jscad, .stl (ASCII or Binary) or .amf:
+Additional you can import OpenSCAD (.scad), STL ASCII or Binary (.stl) and AMF (.amf) files, and create .jscad, .stl (ASCII or Binary), dxf or .amf:
 <pre>
 % openjscad example001.scad -o example001.jscad
 % openjscad example001.scad -o example001.stl
@@ -74,7 +74,7 @@ Additional you can import OpenSCAD (.scad), STL ASCII or Binary (.stl) and AMF (
 </pre>
 
 * ``-o`` stands for output
-* ``-of`` stands for output format (jscad, stl (default), stla, stlb, amf)
+* ``-of`` stands for output format (jscad, stl (default), stla, stlb, amf, dxf)
 
 See also how to pass variables from CLI the to main(): <a href="https://github.com/Spiritdude/OpenJSCAD.org/wiki/User-Guide#command-line-interface-cli--parameters">Command Line Interface Parameters</a>.
 
